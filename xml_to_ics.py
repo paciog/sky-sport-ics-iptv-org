@@ -18,15 +18,23 @@ def escape_ics_text(text):
         .replace("\n", "\\n")
     )
 
-def load_excluded_words(filepath="filter.json"):
+def load_filters(filepath="filter.json"):
     if not os.path.exists(filepath):
-        return []
+        return [], []
     with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
-        words = data if isinstance(data, list) else data.get("exclude", [])
-        return [w.lower().strip() for w in words if isinstance(w, str) and w.strip()]
+        if isinstance(data, list):
+            # Retrocompatibilità se il file contiene solo una lista semplice
+            return [], [w.lower().strip() for w in data if isinstance(w, str) and w.strip()]
+        
+        include_raw = data.get("include", [])
+        exclude_raw = data.get("exclude", [])
+        
+        included = [w.lower().strip() for w in include_raw if isinstance(w, str) and w.strip()]
+        excluded = [w.lower().strip() for w in exclude_raw if isinstance(w, str) and w.strip()]
+        return included, excluded
 
-excluded_words = load_excluded_words("filter.json")
+included_words, excluded_words = load_filters("filter.json")
 
 tree = ET.parse("guide.xml")
 root = tree.getroot()
@@ -43,6 +51,7 @@ ics_lines = [
     "VERSION:2.0",
     "PRODID:-//SkySportEPG//IT",
     "CALSCALE:GREGORIAN",
+    "NAME:Sport in TV",
     "X-WR-CALNAME:Sport in TV",
     "X-WR-TIMEZONE:Europe/Rome",
 ]
@@ -71,7 +80,14 @@ for prog in root.findall("programme"):
     desc_el = prog.find("desc")
     desc = desc_el.text.strip() if desc_el is not None and desc_el.text else ""
 
+    # Ricerca su titolo, sottotitolo e categoria (case-insensitive)
     searchable_text = f"{title} {subtitle} {category_str}".lower()
+
+    # 1. Mantiene l'evento solo se contiene almeno una parola in "include"
+    if included_words and not any(word in searchable_text for word in included_words):
+        continue
+
+    # 2. Scarta l'evento se contiene almeno una parola in "exclude"
     if any(word in searchable_text for word in excluded_words):
         continue
 
