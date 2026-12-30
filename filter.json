@@ -1,4 +1,9 @@
 {
+   "include": [
+    "diretta",
+    "basket",
+    "nba"
+  ],
   "exclude": [
     "replica",
     "sky sport 24",
