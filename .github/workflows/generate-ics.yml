@@ -22,7 +22,7 @@ jobs:
           git clone --depth 1 https://github.com epg-tool
           cd epg-tool
           npm install
-          npx epg-grabber --channels=../channels.xml --output=../guide.xml --days=7
+          npm run grab --- --channels=../channels.xml --output=../guide.xml --days=7
 
       - name: Converti XML in ICS
         run: python3 xml_to_ics.py
