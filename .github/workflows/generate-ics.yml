@@ -19,8 +19,7 @@ jobs:
 
       - name: Clona iptv-org/epg e scarica i dati Sky
         run: |
-          REPO="iptv-org/epg.git"
-          git clone --depth 1 "https://github.com{REPO}" epg-tool
+          git clone --depth 1 https://github.com/iptv-org/epg.git epg-tool
           cd epg-tool
           npm install
           npm run grab --- --channels=../channels.xml --output=../guide.xml --days=7
