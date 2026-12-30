@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site generator-info-name="WebGrab+Plus/w MDB &amp; REX Postprocess -- version V1.56.24 -- Jan van Straaten" site="guidatv.sky.it">
+  <channels>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=929##_##icon_file=929_home.png" xmltv_id="Sky Sport24 HD">Sky Sport24 HD</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=8714##_##icon_file=8714_home.png" xmltv_id="Sky Sport 1 HD">Sky Sport 1 HD</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=7507##_##icon_file=7507_home.png" xmltv_id="Sky Sport 2 HD">Sky Sport 2 HD</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=8693##_##icon_file=8693_home.png" xmltv_id="Sky Sport 3 HD">Sky Sport 3 HD</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=8027##_##icon_file=21464_home.png" xmltv_id="Fox Sports HD">Fox Sports HD</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=8413##_##icon_file=30366_home.png" xmltv_id="Sky Sport F1 HD">Sky Sport F1 HD</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=8434##_##icon_file=8434_home.png" xmltv_id="Sky Sport MotoGP HD">Sky Sport MotoGP HD</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=307##_##icon_file=307_home.png" xmltv_id="Eurosport HD">Eurosport HD</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=8793##_##icon_file=8793_home.png" xmltv_id="Sportitalia">Sportitalia</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=807##_##icon_file=807_home.png" xmltv_id="Rai Sport 1">Rai Sport 1</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=6612##_##icon_file=6612_home.png" xmltv_id="Rai Sport 2">Rai Sport 2</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=8317##_##icon_file=27098_home.png" xmltv_id="Rai Sport 1 DTT">Rai Sport 1 DTT</channel>
+    <channel update="i" site="guidatv.sky.it" site_id="##id=8315##_##icon_file=27115_home.png" xmltv_id="Rai Sport 2 DTT">Rai Sport 2 DTT</channel>
+  </channels>
+</site>
