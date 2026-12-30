@@ -4,12 +4,10 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 def parse_xmltv_date(date_str):
-    # Converte da "20261230150000 +0100" a formato iCalendar "20261230T150000"
     dt = datetime.strptime(date_str.split(' ')[0], "%Y%m%d%H%M%S")
     return dt.strftime("%Y%m%dT%H%M%S")
 
 def escape_ics_text(text):
-    # Esegue l'escaping dei caratteri riservati dallo standard RFC 5545 (iCalendar)
     if not text:
         return ""
     return (
@@ -25,7 +23,6 @@ def load_excluded_words(filepath="filter.json"):
         return []
     with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
-        # Supporta sia una lista diretta ["replica", "studio"] sia un oggetto {"exclude": [...]}
         words = data if isinstance(data, list) else data.get("exclude", [])
         return [w.lower().strip() for w in words if isinstance(w, str) and w.strip()]
 
@@ -46,7 +43,7 @@ ics_lines = [
     "VERSION:2.0",
     "PRODID:-//SkySportEPG//IT",
     "CALSCALE:GREGORIAN",
-    "X-WR-CALNAME:Sky Sport Programmazione",
+    "X-WR-CALNAME:Sport in TV",
     "X-WR-TIMEZONE:Europe/Rome",
 ]
 
@@ -74,12 +71,10 @@ for prog in root.findall("programme"):
     desc_el = prog.find("desc")
     desc = desc_el.text.strip() if desc_el is not None and desc_el.text else ""
 
-    # Controllo parole escluse (case-insensitive) su titolo, sottotitolo e categoria
     searchable_text = f"{title} {subtitle} {category_str}".lower()
     if any(word in searchable_text for word in excluded_words):
         continue
 
-    # Costruzione descrizione completa
     desc_parts = []
     if subtitle:
         desc_parts.append(f"Evento: {subtitle}")
