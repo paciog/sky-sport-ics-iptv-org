@@ -27,7 +27,7 @@ jobs:
           tree = ET.parse("sites/guidatv.sky.it/guidatv.sky.it.channels.xml")
           root = tree.getroot()
           new_root = ET.Element("channels")
-          keywords = ["Sky Sport", "Eurosport", "Rai Sport"]
+          keywords = ["Sky Sport", "Eurosport", "Rai Sport", "Sportitalia"]
           for ch in root.findall("channel"):
               name = ch.text or ""
               if any(k.lower() in name.lower() for k in keywords):
