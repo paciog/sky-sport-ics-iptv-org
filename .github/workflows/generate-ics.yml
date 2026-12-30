@@ -27,11 +27,11 @@ jobs:
       - name: Converti XML in ICS
         run: python3 xml_to_ics.py
 
-      - name: Pulisci file temporanei e salva sky_sport.ics
+      - name: Pulisci file temporanei e salva sky_sport.ics e guide.xml
         run: |
-          rm -rf epg-tool guide.xml
+          rm -rf epg-tool
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
-          git add sky_sport.ics
-          git commit -m "Aggiornamento automatico palinsesto Sky Sport" || exit 0
+          git add sky_sport.ics guide.xml
+          git commit -m "Aggiornamento automatico palinsesto Sport in TV" || exit 0
           git push
