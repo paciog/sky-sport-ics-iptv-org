@@ -22,16 +22,28 @@ jobs:
           git clone --depth 1 https://github.com/iptv-org/epg.git epg-tool
           cd epg-tool
           npm install
+          python3 -c '
+          import xml.etree.ElementTree as ET
+          tree = ET.parse("sites/guidatv.sky.it/guidatv.sky.it.channels.xml")
+          root = tree.getroot()
+          new_root = ET.Element("channels")
+          keywords = ["Sky Sport", "Eurosport", "Rai Sport"]
+          for ch in root.findall("channel"):
+              name = ch.text or ""
+              if any(k.lower() in name.lower() for k in keywords):
+                  new_root.append(ch)
+          ET.ElementTree(new_root).write("../channels.xml", encoding="utf-8", xml_declaration=True)
+          '
           npm run grab --- --channels=../channels.xml --output=../guide.xml --days=7
 
       - name: Converti XML in ICS
         run: python3 xml_to_ics.py
 
-      - name: Pulisci file temporanei e salva sky_sport.ics e guide.xml
+      - name: Pulisci file temporanei e salva sky_sport.ics, guide.xml e channels.xml
         run: |
           rm -rf epg-tool
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
-          git add sky_sport.ics guide.xml
+          git add sky_sport.ics guide.xml channels.xml
           git commit -m "Aggiornamento automatico palinsesto Sport in TV" || exit 0
           git push
