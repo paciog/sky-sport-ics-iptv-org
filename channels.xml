@@ -1,18 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<site generator-info-name="WebGrab+Plus/w MDB &amp; REX Postprocess -- version V1.56.24 -- Jan van Straaten" site="guidatv.sky.it">
-  <channels>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=929##_##icon_file=929_home.png" xmltv_id="Sky Sport24 HD">Sky Sport24 HD</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=8714##_##icon_file=8714_home.png" xmltv_id="Sky Sport 1 HD">Sky Sport 1 HD</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=7507##_##icon_file=7507_home.png" xmltv_id="Sky Sport 2 HD">Sky Sport 2 HD</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=8693##_##icon_file=8693_home.png" xmltv_id="Sky Sport 3 HD">Sky Sport 3 HD</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=8027##_##icon_file=21464_home.png" xmltv_id="Fox Sports HD">Fox Sports HD</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=8413##_##icon_file=30366_home.png" xmltv_id="Sky Sport F1 HD">Sky Sport F1 HD</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=8434##_##icon_file=8434_home.png" xmltv_id="Sky Sport MotoGP HD">Sky Sport MotoGP HD</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=307##_##icon_file=307_home.png" xmltv_id="Eurosport HD">Eurosport HD</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=8793##_##icon_file=8793_home.png" xmltv_id="Sportitalia">Sportitalia</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=807##_##icon_file=807_home.png" xmltv_id="Rai Sport 1">Rai Sport 1</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=6612##_##icon_file=6612_home.png" xmltv_id="Rai Sport 2">Rai Sport 2</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=8317##_##icon_file=27098_home.png" xmltv_id="Rai Sport 1 DTT">Rai Sport 1 DTT</channel>
-    <channel update="i" site="guidatv.sky.it" site_id="##id=8315##_##icon_file=27115_home.png" xmltv_id="Rai Sport 2 DTT">Rai Sport 2 DTT</channel>
+<?xml version='1.0' encoding='utf-8'?>
+<channels><channel site="guidatv.sky.it" site_id="DTH#807" lang="it" xmltv_id="RaiSport.it@SD">RAI Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#8613" lang="it" xmltv_id="SkySport259.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9046" lang="it" xmltv_id="SkySport258.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9093" lang="it" xmltv_id="SkySportArena.it@SD">Sky Sport Arena</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9094" lang="it" xmltv_id="SkySport24.it@SD">Sky Sport24</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9096" lang="it" xmltv_id="SkySportF1.it@SD">Sky Sport F1</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9102" lang="it" xmltv_id="SkySportMotoGP.it@SD">Sky Sport MotoGP</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9103" lang="it" xmltv_id="SkySportMax.it@SD">Sky Sport Max</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9113" lang="it" xmltv_id="SkySportCalcio.it@SD">Sky Sport Calcio</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9116" lang="it" xmltv_id="SkySportBasket.it@SD">Sky Sport Basket</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#10013" lang="it" xmltv_id="SkySport4K.it@UHD">Sky Sport 4K</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#10254" lang="it" xmltv_id="SkySportGolf.it@SD">Sky Sport Golf</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11237" lang="it" xmltv_id="SkySportTennis.it@SD">Sky Sport Tennis</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11386" lang="it" xmltv_id="SkySport257.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11490" lang="it" xmltv_id="SkySport254.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11491" lang="it" xmltv_id="SkySport255.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11492" lang="it" xmltv_id="SkySport256.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11494" lang="it" xmltv_id="SkySport253.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11496" lang="it" xmltv_id="SkySport252.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11497" lang="it" xmltv_id="SkySport251.it@SD">Sky Sport</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11909" lang="it" xmltv_id="SkySportMix.it@SD">Sky Sport Mix</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#11910" lang="it" xmltv_id="SkySportLegend.it@SD">Sky Sport Legend</channel>
+  <channel site="guidatv.sky.it" site_id="DTH#9097" lang="it" xmltv_id="SkySportUno.it@SD">Sky Sport Uno</channel>
   </channels>
-</site>
