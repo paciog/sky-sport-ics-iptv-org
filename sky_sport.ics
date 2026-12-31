@@ -7,7 +7,7 @@ X-WR-CALNAME:Sport in TV
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
 UID:20261231T201500-RaiSport.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T201500
 DTEND;TZID=Europe/Rome:20261231T222000
 SUMMARY:Stag. 2026 - Basket: Serie A1 femminile [RAI Sport]
@@ -15,7 +15,7 @@ DESCRIPTION:Categoria: Intrattenimento/Intrattenimento\nSt2026 Finale: Reyer - S
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T185000-RaiSport.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T185000
 DTEND;TZID=Europe/Rome:20270101T210000
 SUMMARY:Basket: Serie A1 femminile [RAI Sport]
@@ -23,7 +23,7 @@ DESCRIPTION:Categoria: Intrattenimento/Intrattenimento\nPallacanestro Femminile:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T071500-RaiSport.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T071500
 DTEND;TZID=Europe/Rome:20270102T092500
 SUMMARY:Basket: Serie A1 femminile [RAI Sport]
@@ -31,7 +31,7 @@ DESCRIPTION:Categoria: Intrattenimento/Intrattenimento\nPallacanestro Femminile:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T160000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T160000
 DTEND;TZID=Europe/Rome:20270101T164500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport24]
@@ -39,7 +39,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T200000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T200000
 DTEND;TZID=Europe/Rome:20270101T204500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport24]
@@ -47,7 +47,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T154500-SkySport24.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T154500
 DTEND;TZID=Europe/Rome:20270104T160000
 SUMMARY:Ep.23 [Sky Sport24]
@@ -55,7 +55,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T154500-SkySport24.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T154500
 DTEND;TZID=Europe/Rome:20270106T160000
 SUMMARY:Ep.24 [Sky Sport24]
@@ -63,7 +63,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T190000-SkySport256.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T190000
 DTEND;TZID=Europe/Rome:20270105T230000
 SUMMARY:Round 13 London Lions - Maxima Roma [Sky Sport]
@@ -71,7 +71,7 @@ DESCRIPTION:Categoria: Sport/Basket\nBasket Eurocup 2026/2027 Round 13. Dalla or
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T025500-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T025500
 DTEND;TZID=Europe/Rome:20261231T051000
 SUMMARY:Virtus Bologna - Derthona Basket [Sky Sport Arena]
@@ -79,7 +79,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Lega Basket Serie A. - La Virtus reduce
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T070500-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T070500
 DTEND;TZID=Europe/Rome:20261231T092000
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Arena]
@@ -87,7 +87,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T030000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T030000
 DTEND;TZID=Europe/Rome:20270101T050000
 SUMMARY:Napoli Basketball - Neptunas Klaipeda [Sky Sport Arena]
@@ -95,7 +95,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Klaipeda Eurocup. - Spissu e compagni\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T070000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T070000
 DTEND;TZID=Europe/Rome:20270101T085500
 SUMMARY:Napoli Basketball - Neptunas Klaipeda [Sky Sport Arena]
@@ -103,23 +103,23 @@ DESCRIPTION:Categoria: Sport/Basket\n... Klaipeda Eurocup. - Spissu e compagni\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T030500-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T030500
 DTEND;TZID=Europe/Rome:20270102T050000
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Arena]
 DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby italiano che conta per la classifica: si sfidano\, nell'imbattuta nuova arena di Bologna\, due squadre di nuovo in corsa per la post season. TC: De Rosa-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T085500-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270102T085500
+UID:20270102T085000-SkySportArena.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270102T085000
 DTEND;TZID=Europe/Rome:20270102T110000
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Arena]
 DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby italiano che conta per la classifica: si sfidano\, nell'imbattuta nuova arena di Bologna\, due squadre di nuovo in corsa per la post season. TC: De Rosa-Soragna.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T125500-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T125500
 DTEND;TZID=Europe/Rome:20270102T132500
 SUMMARY:Speciale Lebron James [Sky Sport Arena]
@@ -127,31 +127,31 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T030500-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T030500
 DTEND;TZID=Europe/Rome:20270103T050000
 SUMMARY:Buducnost - Aquila Trento [Sky Sport Arena]
 DESCRIPTION:Categoria: Sport/Basket\nA tre giornate dalla fine della stagione regolare\, l'Aquila vola in Montenegro per inseguire la qualificazione ai playoff. All'andata vinse Trento 94-92. Telecronaca di Paolo Redi.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T030000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T030000
+UID:20270104T030500-SkySportArena.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T030500
 DTEND;TZID=Europe/Rome:20270104T050000
 SUMMARY:Napoli Basketball - Neptunas Klaipeda [Sky Sport Arena]
 DESCRIPTION:Categoria: Sport/Basket\n... Klaipeda Eurocup. - Spissu e compagni\, gia' qualificati per i playoff\, difendono il primo posto nel gruppo C ospitando la squadra lituana penultima in classifica. All'andata Napoli vinse a Klaipeda 94-85. TC: Palermo.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T180000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T180000
-DTEND;TZID=Europe/Rome:20270104T184500
+UID:20270104T175000-SkySportArena.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T175000
+DTEND;TZID=Europe/Rome:20270104T183500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Arena]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T030000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T030000
 DTEND;TZID=Europe/Rome:20270105T050000
 SUMMARY:Olimpia Milano - Maxima Roma [Sky Sport Arena]
@@ -159,15 +159,15 @@ DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Nel basket italiano t
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T030000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T030000
 DTEND;TZID=Europe/Rome:20270106T050000
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Basket\nDal PalaDozza di Bologna\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby italiano che conta per la classifica: si sfidano\, nell'imbattuta nuova arena di Bologna\, due squadre di nuovo in corsa per la post season. TC: De Rosa-Soragna.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T113000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T113000
 DTEND;TZID=Europe/Rome:20270106T121500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Arena]
@@ -175,7 +175,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T003000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T003000
 DTEND;TZID=Europe/Rome:20261231T022000
 SUMMARY:Napoli Basketball - Neptunas Klaipeda [Sky Sport Basket]
@@ -183,7 +183,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Klaipeda Eurocup. - Spissu e compagni\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T022000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T022000
 DTEND;TZID=Europe/Rome:20261231T030000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -191,7 +191,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T030000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T030000
 DTEND;TZID=Europe/Rome:20261231T050000
 SUMMARY:Los Angeles Lakers - Houston Rockets [Sky Sport Basket]
@@ -199,7 +199,7 @@ DESCRIPTION:Categoria: Sport/Basket\nDietro gli Spurs\, leader a Ovest\, ci sono
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T050000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T050000
 DTEND;TZID=Europe/Rome:20261231T065000
 SUMMARY:Efes - Barcellona [Sky Sport Basket]
@@ -207,7 +207,7 @@ DESCRIPTION:Categoria: Sport/Basket\nDue grandi nobili del basket europeo\, ques
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T065000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T065000
 DTEND;TZID=Europe/Rome:20261231T072000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -215,7 +215,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T072000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T072000
 DTEND;TZID=Europe/Rome:20261231T091500
 SUMMARY:Los Angeles Lakers - Houston Rockets [Sky Sport Basket]
@@ -223,7 +223,7 @@ DESCRIPTION:Categoria: Sport/Basket\nDietro gli Spurs\, leader a Ovest\, ci sono
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T091500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T091500
 DTEND;TZID=Europe/Rome:20261231T094500
 SUMMARY:Ep.14 [Sky Sport Basket]
@@ -231,7 +231,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T094500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T094500
 DTEND;TZID=Europe/Rome:20261231T115500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Basket]
@@ -239,7 +239,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T115500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T115500
 DTEND;TZID=Europe/Rome:20261231T121500
 SUMMARY:Ep.22 [Sky Sport Basket]
@@ -247,7 +247,7 @@ DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approf
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T121500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T121500
 DTEND;TZID=Europe/Rome:20261231T123000
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
@@ -255,7 +255,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T123000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T123000
 DTEND;TZID=Europe/Rome:20261231T141500
 SUMMARY:Denver Nuggets - Minnesota Timberwolves [Sky Sport Basket]
@@ -263,7 +263,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Timberwolves NBA. - La rivalita' tra T'
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T141500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T141500
 DTEND;TZID=Europe/Rome:20261231T144500
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -271,7 +271,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T144500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T144500
 DTEND;TZID=Europe/Rome:20261231T164500
 SUMMARY:Napoli Basketball - Neptunas Klaipeda [Sky Sport Basket]
@@ -279,7 +279,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Klaipeda Eurocup. - Spissu e compagni\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T164500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T164500
 DTEND;TZID=Europe/Rome:20261231T170500
 SUMMARY:Ep.22 [Sky Sport Basket]
@@ -287,7 +287,7 @@ DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approf
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T170500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T170500
 DTEND;TZID=Europe/Rome:20261231T173500
 SUMMARY:Ep.14 [Sky Sport Basket]
@@ -295,7 +295,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T173500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T173500
 DTEND;TZID=Europe/Rome:20261231T194500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Basket]
@@ -303,7 +303,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T194500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T194500
 DTEND;TZID=Europe/Rome:20261231T202000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -311,7 +311,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T202000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T202000
 DTEND;TZID=Europe/Rome:20261231T221500
 SUMMARY:Los Angeles Lakers - Houston Rockets [Sky Sport Basket]
@@ -319,7 +319,7 @@ DESCRIPTION:Categoria: Sport/Basket\nDietro gli Spurs\, leader a Ovest\, ci sono
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T221500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T221500
 DTEND;TZID=Europe/Rome:20261231T223000
 SUMMARY:Ep.22 [Sky Sport Basket]
@@ -327,7 +327,7 @@ DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approf
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T223000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T223000
 DTEND;TZID=Europe/Rome:20261231T231500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
@@ -335,7 +335,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T231500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T231500
 DTEND;TZID=Europe/Rome:20270101T013000
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Basket]
@@ -343,7 +343,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T013000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T013000
 DTEND;TZID=Europe/Rome:20270101T014500
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
@@ -351,7 +351,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T014500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T014500
 DTEND;TZID=Europe/Rome:20270101T033000
 SUMMARY:Denver Nuggets - Minnesota Timberwolves [Sky Sport Basket]
@@ -359,7 +359,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Timberwolves NBA. - La rivalita' tra T'
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T033000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T033000
 DTEND;TZID=Europe/Rome:20270101T035500
 SUMMARY:Ep.14 [Sky Sport Basket]
@@ -367,7 +367,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T035500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T035500
 DTEND;TZID=Europe/Rome:20270101T044000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
@@ -375,7 +375,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T044000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T044000
 DTEND;TZID=Europe/Rome:20270101T050000
 SUMMARY:Ep.22 [Sky Sport Basket]
@@ -383,7 +383,7 @@ DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T050000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T050000
 DTEND;TZID=Europe/Rome:20270101T070000
 SUMMARY:Los Angeles Lakers - Houston Rockets [Sky Sport Basket]
@@ -391,7 +391,7 @@ DESCRIPTION:Categoria: Sport/Basket\nDietro gli Spurs\, leader a Ovest\, ci sono
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T070000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T070000
 DTEND;TZID=Europe/Rome:20270101T072500
 SUMMARY:Ep.14 [Sky Sport Basket]
@@ -399,127 +399,127 @@ DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T072500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T072500
-DTEND;TZID=Europe/Rome:20270101T092500
+DTEND;TZID=Europe/Rome:20270101T094500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby italiano che conta per la classifica: si sfidano\, nell'imbattuta nuova arena di Bologna\, due squadre di nuovo in corsa per la post season. TC: De Rosa-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T092500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T092500
-DTEND;TZID=Europe/Rome:20270101T100000
+UID:20270101T094500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T094500
+DTEND;TZID=Europe/Rome:20270101T102000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T100000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T100000
-DTEND;TZID=Europe/Rome:20270101T120000
+UID:20270101T102000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T102000
+DTEND;TZID=Europe/Rome:20270101T120500
 SUMMARY:Denver Nuggets - Minnesota Timberwolves [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Timberwolves NBA. - La rivalita' tra T'Wolves e Nuggets\, avversarie in serie di playoff in 3 degli ultimi 4 anni\, si rinnova nel primo di due incontri consecutivi in regular season. TC Vismara-Soragna
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T120000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T120000
-DTEND;TZID=Europe/Rome:20270101T124000
+UID:20270101T120500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T120500
+DTEND;TZID=Europe/Rome:20270101T124500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T124000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T124000
+UID:20270101T124500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T124500
 DTEND;TZID=Europe/Rome:20270101T144500
 SUMMARY:Napoli Basketball - Neptunas Klaipeda [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Klaipeda Eurocup. - Spissu e compagni\, gia' qualificati per i playoff\, difendono il primo posto nel gruppo C ospitando la squadra lituana penultima in classifica. All'andata Napoli vinse a Klaipeda 94-85. TC: Palermo.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T144500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T144500
-DTEND;TZID=Europe/Rome:20270101T150000
+DTEND;TZID=Europe/Rome:20270101T150500
 SUMMARY:Ep.22 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approfondimento sulla NBA\, per ripercorrere tutti i momenti piu' significativi del 2026. In studio: Bonfardeci-Bevacqua
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T150000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T150000
-DTEND;TZID=Europe/Rome:20270101T151500
+UID:20270101T150500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T150500
+DTEND;TZID=Europe/Rome:20270101T152000
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026. - Generazione Olimpia - Un Settore... (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T151500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T151500
-DTEND;TZID=Europe/Rome:20270101T171500
+UID:20270101T152000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T152000
+DTEND;TZID=Europe/Rome:20270101T173000
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby italiano che conta per la classifica: si sfidano\, nell'imbattuta nuova arena di Bologna\, due squadre di nuovo in corsa per la post season. TC: De Rosa-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T171500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T171500
-DTEND;TZID=Europe/Rome:20270101T174500
+UID:20270101T173000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T173000
+DTEND;TZID=Europe/Rome:20270101T180500
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T174500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T174500
-DTEND;TZID=Europe/Rome:20270101T194000
+UID:20270101T180500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T180500
+DTEND;TZID=Europe/Rome:20270101T195500
 SUMMARY:Los Angeles Lakers - Houston Rockets [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nDietro gli Spurs\, leader a Ovest\, ci sono Lakers e Rockets: quello dei texani e' il miglior attacco NBA\, con L.A. subito dietro. Telecronaca di Flavio Tranquillo e Davide Pessina
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T194000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T194000
-DTEND;TZID=Europe/Rome:20270101T203000
+UID:20270101T195500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T195500
+DTEND;TZID=Europe/Rome:20270101T204000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T203000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T203000
-DTEND;TZID=Europe/Rome:20270101T223000
+UID:20270101T204000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T204000
+DTEND;TZID=Europe/Rome:20270101T225500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby italiano che conta per la classifica: si sfidano\, nell'imbattuta nuova arena di Bologna\, due squadre di nuovo in corsa per la post season. TC: De Rosa-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T223000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T223000
-DTEND;TZID=Europe/Rome:20270101T230000
+UID:20270101T225500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T225500
+DTEND;TZID=Europe/Rome:20270101T232000
 SUMMARY:Ep.2 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nFlavio Tranquillo e Mauro Bevacqua parlano del tiro: cos'e' un "buon" tiro? E ancora prima: esiste il "buon" tiro? Il tiro da tre ("immorale" ha detto qualcuno) ha veramente rovinato il gioco?
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T230000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270101T230000
-DTEND;TZID=Europe/Rome:20270102T010000
+UID:20270101T232000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270101T232000
+DTEND;TZID=Europe/Rome:20270102T010500
 SUMMARY:Denver Nuggets - Minnesota Timberwolves [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Timberwolves NBA. - La rivalita' tra T'Wolves e Nuggets\, avversarie in serie di playoff in 3 degli ultimi 4 anni\, si rinnova nel primo di due incontri consecutivi in regular season. TC Vismara-Soragna
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T010000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270102T010000
+UID:20270102T010500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270102T010500
 DTEND;TZID=Europe/Rome:20270102T013000
 SUMMARY:Ep.11 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nLe giocate piu' belle e i momenti piu' importanti dal mondo del basket a stelle e strisce.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T013000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T013000
 DTEND;TZID=Europe/Rome:20270102T042500
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -527,7 +527,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Mavericks NBA. - Il 2027 della NBA su S
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T042500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T042500
 DTEND;TZID=Europe/Rome:20270102T050000
 SUMMARY:Ep.14 [Sky Sport Basket]
@@ -535,7 +535,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T050000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T050000
 DTEND;TZID=Europe/Rome:20270102T052500
 SUMMARY:Ep.11 [Sky Sport Basket]
@@ -543,7 +543,7 @@ DESCRIPTION:Categoria: Sport/Basket\nLe giocate piu' belle e i momenti piu' impo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T052500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T052500
 DTEND;TZID=Europe/Rome:20270102T072500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Basket]
@@ -551,7 +551,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T072500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T072500
 DTEND;TZID=Europe/Rome:20270102T080000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -559,7 +559,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T080000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T080000
 DTEND;TZID=Europe/Rome:20270102T100000
 SUMMARY:Napoli Basketball - Neptunas Klaipeda [Sky Sport Basket]
@@ -567,7 +567,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Klaipeda Eurocup. - Spissu e compagni\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T100000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T100000
 DTEND;TZID=Europe/Rome:20270102T103000
 SUMMARY:Ep.14 [Sky Sport Basket]
@@ -575,7 +575,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T103000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T103000
 DTEND;TZID=Europe/Rome:20270102T122500
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -583,7 +583,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il der
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T122500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T122500
 DTEND;TZID=Europe/Rome:20270102T125500
 SUMMARY:Ep.2 [Sky Sport Basket]
@@ -591,7 +591,7 @@ DESCRIPTION:Categoria: Sport/Basket\nFlavio Tranquillo e Mauro Bevacqua parlano 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T125500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T125500
 DTEND;TZID=Europe/Rome:20270102T144500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Basket]
@@ -599,7 +599,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T144500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T144500
 DTEND;TZID=Europe/Rome:20270102T150500
 SUMMARY:Ep.22 [Sky Sport Basket]
@@ -607,7 +607,7 @@ DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T150500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T150500
 DTEND;TZID=Europe/Rome:20270102T154500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
@@ -615,7 +615,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T154500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T154500
 DTEND;TZID=Europe/Rome:20270102T160500
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
@@ -623,7 +623,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T160500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T160500
 DTEND;TZID=Europe/Rome:20270102T180000
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -631,7 +631,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il der
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T180000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T180000
 DTEND;TZID=Europe/Rome:20270102T182000
 SUMMARY:Ep.22 [Sky Sport Basket]
@@ -639,7 +639,7 @@ DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T182000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T182000
 DTEND;TZID=Europe/Rome:20270102T185000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -647,15 +647,15 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T185000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T185000
 DTEND;TZID=Europe/Rome:20270102T210000
 SUMMARY:Reggio Emilia - Roma Basketball [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... Basketball Serie A Basket. - Dal PalaBigi di Reggio Emilia\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basketball Lega Basket Serie A. - Al PalaBigi si gioca una sfida fra due squadre con lo stesso record\, 4 vittorie e 9 sconfitte\, e che cercano allontanare la zona pericolosa della classifica. Telecronaca: Solaini-Soragna.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T210000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T210000
 DTEND;TZID=Europe/Rome:20270102T225500
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -663,7 +663,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il der
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T225500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T225500
 DTEND;TZID=Europe/Rome:20270102T232500
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -671,7 +671,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T232500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T232500
 DTEND;TZID=Europe/Rome:20270102T234000
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
@@ -679,7 +679,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T234000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T234000
 DTEND;TZID=Europe/Rome:20270103T014000
 SUMMARY:Napoli Basketball - Neptunas Klaipeda [Sky Sport Basket]
@@ -687,7 +687,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Klaipeda Eurocup. - Spissu e compagni\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T014000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T014000
 DTEND;TZID=Europe/Rome:20270103T015500
 SUMMARY:Ep.22 [Sky Sport Basket]
@@ -695,7 +695,7 @@ DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approf
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T015500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T015500
 DTEND;TZID=Europe/Rome:20270103T022500
 SUMMARY:Ep.11 [Sky Sport Basket]
@@ -703,7 +703,7 @@ DESCRIPTION:Categoria: Sport/Basket\nLe giocate piu' belle e i momenti piu' impo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T022500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T022500
 DTEND;TZID=Europe/Rome:20270103T043000
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -711,7 +711,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il der
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T043000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T043000
 DTEND;TZID=Europe/Rome:20270103T050000
 SUMMARY:Ep.2 [Sky Sport Basket]
@@ -719,7 +719,7 @@ DESCRIPTION:Categoria: Sport/Basket\nFlavio Tranquillo e Mauro Bevacqua parlano 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T050000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T050000
 DTEND;TZID=Europe/Rome:20270103T051500
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
@@ -727,55 +727,55 @@ DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T051500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T051500
-DTEND;TZID=Europe/Rome:20270103T071500
+DTEND;TZID=Europe/Rome:20270103T071000
 SUMMARY:Reggio Emilia - Roma Basketball [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... Serie A Basket. - Dal PalaBigi di Reggio Emilia\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Al PalaBigi si gioca una sfida fra due squadre con lo stesso record\, 4 vittorie e 9 sconfitte\, e che cercano allontanare la zona pericolosa della classifica. Telecronaca: Solaini-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T071500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T071500
+UID:20270103T071000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T071000
 DTEND;TZID=Europe/Rome:20270103T074500
 SUMMARY:Ep.11 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nLe giocate piu' belle e i momenti piu' importanti dal mondo del basket a stelle e strisce.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T074500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T074500
-DTEND;TZID=Europe/Rome:20270103T094500
+DTEND;TZID=Europe/Rome:20270103T094000
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il derby texano: i Rockets di Sengun contro i Mavs del baby-fenomeno Cooper Flagg. Telecronaca di Davide Fumagalli e Marco Mastrorilli
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T094500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T094500
+UID:20270103T094000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T094000
 DTEND;TZID=Europe/Rome:20270103T103000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T103000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T103000
-DTEND;TZID=Europe/Rome:20270103T110000
+DTEND;TZID=Europe/Rome:20270103T105000
 SUMMARY:Prepartita [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Serie A. - In attesa della sfida fra Napoli e Virtus Bologna\, Giulia Cicchine' e Davide Pessina\, con le interviste di Gaia Accoto\, analizzano la quattordicesima giornata di serie A.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T110000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T110000
+UID:20270103T105000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T105000
 DTEND;TZID=Europe/Rome:20270103T130000
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... Bologna Lega Basket Serie A. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Bologna Lega Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T130000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T130000
 DTEND;TZID=Europe/Rome:20270103T131500
 SUMMARY:Postpartita [Sky Sport Basket]
@@ -783,119 +783,119 @@ DESCRIPTION:Categoria: Sport/Basket\n... Serie A. - La partita fra Napoli e Virt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T131500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T131500
-DTEND;TZID=Europe/Rome:20270103T134500
+DTEND;TZID=Europe/Rome:20270103T135000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T134500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T134500
+UID:20270103T135000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T135000
 DTEND;TZID=Europe/Rome:20270103T154500
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il derby texano: i Rockets di Sengun contro i Mavs del baby-fenomeno Cooper Flagg. Telecronaca di Davide Fumagalli e Marco Mastrorilli
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T154500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T154500
-DTEND;TZID=Europe/Rome:20270103T160000
+DTEND;TZID=Europe/Rome:20270103T160500
 SUMMARY:Ep.22 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approfondimento sulla NBA\, per ripercorrere tutti i momenti piu' significativi del 2026. In studio: Bonfardeci-Bevacqua
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T160000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T160000
-DTEND;TZID=Europe/Rome:20270103T180000
+UID:20270103T160500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T160500
+DTEND;TZID=Europe/Rome:20270103T175500
 SUMMARY:Reggio Emilia - Roma Basketball [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... Serie A Basket. - Dal PalaBigi di Reggio Emilia\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Al PalaBigi si gioca una sfida fra due squadre con lo stesso record\, 4 vittorie e 9 sconfitte\, e che cercano allontanare la zona pericolosa della classifica. Telecronaca: Solaini-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T180000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T180000
-DTEND;TZID=Europe/Rome:20270103T183000
+UID:20270103T175500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T175500
+DTEND;TZID=Europe/Rome:20270103T182500
 SUMMARY:Ep.2 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nFlavio Tranquillo e Mauro Bevacqua parlano del tiro: cos'e' un "buon" tiro? E ancora prima: esiste il "buon" tiro? Il tiro da tre ("immorale" ha detto qualcuno) ha veramente rovinato il gioco?
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T183000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T183000
-DTEND;TZID=Europe/Rome:20270103T203000
+UID:20270103T182500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T182500
+DTEND;TZID=Europe/Rome:20270103T202000
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... A Basket. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T203000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T203000
-DTEND;TZID=Europe/Rome:20270103T211500
+UID:20270103T202000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T202000
+DTEND;TZID=Europe/Rome:20270103T210500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T211500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T211500
-DTEND;TZID=Europe/Rome:20270103T213000
+UID:20270103T210500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T210500
+DTEND;TZID=Europe/Rome:20270103T212500
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026. - Generazione Olimpia - Un Settore... (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T213000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T213000
+UID:20270103T212500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T212500
 DTEND;TZID=Europe/Rome:20270103T220000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T220000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T220000
-DTEND;TZID=Europe/Rome:20270104T010000
+DTEND;TZID=Europe/Rome:20270104T005500
 SUMMARY:Denver Nuggets - Detroit Pistons [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Pistons NBA. - Dalla Ball Arena di Denver\, Stati Uniti.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T010000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T010000
-DTEND;TZID=Europe/Rome:20270104T013000
+UID:20270104T005500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T005500
+DTEND;TZID=Europe/Rome:20270104T012500
 SUMMARY:Ep.11 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nLe giocate piu' belle e i momenti piu' importanti dal mondo del basket a stelle e strisce.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T013000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T013000
+UID:20270104T012500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T012500
 DTEND;TZID=Europe/Rome:20270104T020000
 SUMMARY:Ep.2 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nFlavio Tranquillo e Mauro Bevacqua parlano del tiro: cos'e' un "buon" tiro? E ancora prima: esiste il "buon" tiro? Il tiro da tre ("immorale" ha detto qualcuno) ha veramente rovinato il gioco?
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T020000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T020000
-DTEND;TZID=Europe/Rome:20270104T040000
+DTEND;TZID=Europe/Rome:20270104T035000
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... A Basket. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T040000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T040000
+UID:20270104T035000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T035000
 DTEND;TZID=Europe/Rome:20270104T041500
 SUMMARY:Ep.22 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approfondimento sulla NBA\, per ripercorrere tutti i momenti piu' significativi del 2026. In studio: Bonfardeci-Bevacqua
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T041500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T041500
 DTEND;TZID=Europe/Rome:20270104T044500
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -903,7 +903,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T044500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T044500
 DTEND;TZID=Europe/Rome:20270104T050000
 SUMMARY:Alla Scoperta Del Mubit - Museo Del... - Ep. 33 - Alla Scoperta Del Mubit - Museo Del Basket Italiano 18/05/2026 [Sky Sport Basket]
@@ -911,7 +911,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Basket Italiano. - Alla Scoperta Del Mu
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T050000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T050000
 DTEND;TZID=Europe/Rome:20270104T070000
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -919,111 +919,111 @@ DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il der
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T070000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T070000
-DTEND;TZID=Europe/Rome:20270104T071500
+DTEND;TZID=Europe/Rome:20270104T072000
 SUMMARY:Ep.22 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nUna puntata speciale del magazine di approfondimento sulla NBA\, per ripercorrere tutti i momenti piu' significativi del 2026. In studio: Bonfardeci-Bevacqua
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T071500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T071500
-DTEND;TZID=Europe/Rome:20270104T080000
+UID:20270104T072000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T072000
+DTEND;TZID=Europe/Rome:20270104T080500
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T080000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T080000
-DTEND;TZID=Europe/Rome:20270104T100000
+UID:20270104T080500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T080500
+DTEND;TZID=Europe/Rome:20270104T101000
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... A Basket. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T100000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T100000
-DTEND;TZID=Europe/Rome:20270104T103000
+UID:20270104T101000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T101000
+DTEND;TZID=Europe/Rome:20270104T103500
 SUMMARY:Ep.2 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nFlavio Tranquillo e Mauro Bevacqua parlano del tiro: cos'e' un "buon" tiro? E ancora prima: esiste il "buon" tiro? Il tiro da tre ("immorale" ha detto qualcuno) ha veramente rovinato il gioco?
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T103000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T103000
+UID:20270104T103500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T103500
 DTEND;TZID=Europe/Rome:20270104T123000
 SUMMARY:Reggio Emilia - Roma Basketball [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... Serie A Basket. - Dal PalaBigi di Reggio Emilia\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Al PalaBigi si gioca una sfida fra due squadre con lo stesso record\, 4 vittorie e 9 sconfitte\, e che cercano allontanare la zona pericolosa della classifica. Telecronaca: Solaini-Soragna.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T123000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T123000
-DTEND;TZID=Europe/Rome:20270104T130000
+DTEND;TZID=Europe/Rome:20270104T130500
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T130000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T130000
+UID:20270104T130500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T130500
 DTEND;TZID=Europe/Rome:20270104T150000
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il derby texano: i Rockets di Sengun contro i Mavs del baby-fenomeno Cooper Flagg. Telecronaca di Davide Fumagalli e Marco Mastrorilli
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T150000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T150000
-DTEND;TZID=Europe/Rome:20270104T154500
+DTEND;TZID=Europe/Rome:20270104T154000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T154500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T154500
-DTEND;TZID=Europe/Rome:20270104T174500
+UID:20270104T154000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T154000
+DTEND;TZID=Europe/Rome:20270104T173500
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... A Basket. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T174500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T174500
-DTEND;TZID=Europe/Rome:20270104T180000
+UID:20270104T173500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T173500
+DTEND;TZID=Europe/Rome:20270104T175500
 SUMMARY:Ep.23 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla pallacanestro statunitense dei professionisti\, con video esclusivi\, interviste e ospiti in studio.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T180000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T180000
+UID:20270104T175500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T175500
 DTEND;TZID=Europe/Rome:20270104T181500
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026. - Generazione Olimpia - Un Settore... (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T181500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T181500
-DTEND;TZID=Europe/Rome:20270104T201500
+DTEND;TZID=Europe/Rome:20270104T201000
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il derby texano: i Rockets di Sengun contro i Mavs del baby-fenomeno Cooper Flagg. Telecronaca di Davide Fumagalli e Marco Mastrorilli
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T201500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T201500
+UID:20270104T201000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T201000
 DTEND;TZID=Europe/Rome:20270104T203000
 SUMMARY:Ep.23 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla pallacanestro statunitense dei professionisti\, con video esclusivi\, interviste e ospiti in studio.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T203000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T203000
 DTEND;TZID=Europe/Rome:20270104T210000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -1031,31 +1031,31 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T210000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T210000
-DTEND;TZID=Europe/Rome:20270104T230000
+DTEND;TZID=Europe/Rome:20270104T225500
 SUMMARY:Reggio Emilia - Roma Basketball [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... Serie A Basket. - Dal PalaBigi di Reggio Emilia\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Al PalaBigi si gioca una sfida fra due squadre con lo stesso record\, 4 vittorie e 9 sconfitte\, e che cercano allontanare la zona pericolosa della classifica. Telecronaca: Solaini-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T230000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T230000
-DTEND;TZID=Europe/Rome:20270104T231500
+UID:20270104T225500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T225500
+DTEND;TZID=Europe/Rome:20270104T231000
 SUMMARY:Ep.23 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla pallacanestro statunitense dei professionisti\, con video esclusivi\, interviste e ospiti in studio.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T231500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T231500
+UID:20270104T231000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T231000
 DTEND;TZID=Europe/Rome:20270104T233000
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026. - Generazione Olimpia - Un Settore... (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026) (ITA 2026)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T233000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T233000
 DTEND;TZID=Europe/Rome:20270105T000000
 SUMMARY:Ep.11 [Sky Sport Basket]
@@ -1063,39 +1063,39 @@ DESCRIPTION:Categoria: Sport/Basket\nLe giocate piu' belle e i momenti piu' impo
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T000000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T000000
-DTEND;TZID=Europe/Rome:20270105T030000
+DTEND;TZID=Europe/Rome:20270105T025500
 SUMMARY:Indiana Pacers - Chicago Bulls [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Bulls NBA. - Sfida tra due squadre della Central Division e occhi puntati sulla matricola dei Bulls Caleb Wilson\, rientrato dopo un infortunio alla mano. Telecronaca in lingua originale
 END:VEVENT
 BEGIN:VEVENT
-UID:20270105T030000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270105T030000
-DTEND;TZID=Europe/Rome:20270105T031500
+UID:20270105T025500-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270105T025500
+DTEND;TZID=Europe/Rome:20270105T031000
 SUMMARY:Ep.23 [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla pallacanestro statunitense dei professionisti\, con video esclusivi\, interviste e ospiti in studio.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270105T031500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270105T031500
+UID:20270105T031000-SkySportBasket.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270105T031000
 DTEND;TZID=Europe/Rome:20270105T040000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T060000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T060000
 DTEND;TZID=Europe/Rome:20270105T080000
 SUMMARY:Reggio Emilia - Roma Basketball [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... Serie A Basket. - Dal PalaBigi di Reggio Emilia\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Al PalaBigi si gioca una sfida fra due squadre con lo stesso record\, 4 vittorie e 9 sconfitte\, e che cercano allontanare la zona pericolosa della classifica. Telecronaca: Solaini-Soragna.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T080000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T080000
 DTEND;TZID=Europe/Rome:20270105T083000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -1103,7 +1103,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T083000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T083000
 DTEND;TZID=Europe/Rome:20270105T084500
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
@@ -1111,15 +1111,15 @@ DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T084500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T084500
 DTEND;TZID=Europe/Rome:20270105T104500
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... A Basket. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T104500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T104500
 DTEND;TZID=Europe/Rome:20270105T113000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
@@ -1127,7 +1127,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T113000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T113000
 DTEND;TZID=Europe/Rome:20270105T114500
 SUMMARY:Ep.23 [Sky Sport Basket]
@@ -1135,7 +1135,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T114500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T114500
 DTEND;TZID=Europe/Rome:20270105T134500
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -1143,7 +1143,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il der
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T134500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T134500
 DTEND;TZID=Europe/Rome:20270105T141500
 SUMMARY:Ep.2 [Sky Sport Basket]
@@ -1151,15 +1151,15 @@ DESCRIPTION:Categoria: Sport/Basket\nFlavio Tranquillo e Mauro Bevacqua parlano 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T141500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T141500
 DTEND;TZID=Europe/Rome:20270105T161500
 SUMMARY:Reggio Emilia - Roma Basketball [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\n... Serie A Basket. - Dal PalaBigi di Reggio Emilia\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Al PalaBigi si gioca una sfida fra due squadre con lo stesso record\, 4 vittorie e 9 sconfitte\, e che cercano allontanare la zona pericolosa della classifica. Telecronaca: Solaini-Soragna.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T161500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T161500
 DTEND;TZID=Europe/Rome:20270105T163000
 SUMMARY:Ep.23 [Sky Sport Basket]
@@ -1167,7 +1167,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T163000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T163000
 DTEND;TZID=Europe/Rome:20270105T183000
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -1175,15 +1175,15 @@ DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il der
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T183000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T183000
 DTEND;TZID=Europe/Rome:20270105T190000
 SUMMARY:Ep.15 [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\, tra highlights e interviste.
+DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\, tra highlights e interviste. Con Giulia Cicchine'.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T190000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T190000
 DTEND;TZID=Europe/Rome:20270105T210000
 SUMMARY:Aquila Trento - Napoli Basketball [Sky Sport Basket]
@@ -1191,7 +1191,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Basketball Eurocup. - From Il T Quotidi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T210000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T210000
 DTEND;TZID=Europe/Rome:20270105T211500
 SUMMARY:Ep.23 [Sky Sport Basket]
@@ -1199,7 +1199,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T211500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T211500
 DTEND;TZID=Europe/Rome:20270105T214500
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -1207,15 +1207,15 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T214500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T214500
 DTEND;TZID=Europe/Rome:20270105T221500
 SUMMARY:Ep.15 [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\, tra highlights e interviste.
+DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\, tra highlights e interviste. Con Giulia Cicchine'.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T221500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T221500
 DTEND;TZID=Europe/Rome:20270105T223000
 SUMMARY:Ep.23 [Sky Sport Basket]
@@ -1223,7 +1223,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T223000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T223000
 DTEND;TZID=Europe/Rome:20270106T003000
 SUMMARY:Round 13 London Lions - Maxima Roma [Sky Sport Basket]
@@ -1231,7 +1231,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Eurocup. - Per importanza e' la seconda
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T003000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T003000
 DTEND;TZID=Europe/Rome:20270106T004500
 SUMMARY:Generazione Olimpia - Un Settore... [Sky Sport Basket]
@@ -1239,7 +1239,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Giovanile Che Guarda Lontano 27/12/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T004500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T004500
 DTEND;TZID=Europe/Rome:20270106T024500
 SUMMARY:Aquila Trento - Napoli Basketball [Sky Sport Basket]
@@ -1247,7 +1247,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Eurocup. - From Il T Quotidiano Arena i
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T024500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T024500
 DTEND;TZID=Europe/Rome:20270106T030000
 SUMMARY:Ep.23 [Sky Sport Basket]
@@ -1255,7 +1255,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T030000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T030000
 DTEND;TZID=Europe/Rome:20270106T060000
 SUMMARY:Denver Nuggets - Phoenix Suns [Sky Sport Basket]
@@ -1263,7 +1263,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Suns NBA. - Devin Booker ha vissuto un 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T060000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T060000
 DTEND;TZID=Europe/Rome:20270106T061500
 SUMMARY:Ep.23 [Sky Sport Basket]
@@ -1271,7 +1271,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T061500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T061500
 DTEND;TZID=Europe/Rome:20270106T081500
 SUMMARY:Round 13 London Lions - Maxima Roma [Sky Sport Basket]
@@ -1279,7 +1279,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Eurocup. - Per importanza e' la seconda
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T081500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T081500
 DTEND;TZID=Europe/Rome:20270106T101500
 SUMMARY:Houston Rockets - Dallas Mavericks [Sky Sport Basket]
@@ -1287,7 +1287,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl 2027 della NBA su Sky si apre con il der
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T101500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T101500
 DTEND;TZID=Europe/Rome:20270106T103000
 SUMMARY:Ep.23 [Sky Sport Basket]
@@ -1295,7 +1295,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T103000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T103000
 DTEND;TZID=Europe/Rome:20270106T123000
 SUMMARY:Houston Rockets - Minnesota Timberwolves [Sky Sport Basket]
@@ -1303,7 +1303,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Timberwolves NBA. - Il rendimento del d
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T123000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T123000
 DTEND;TZID=Europe/Rome:20270106T124500
 SUMMARY:Ep.23 [Sky Sport Basket]
@@ -1311,7 +1311,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T124500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T124500
 DTEND;TZID=Europe/Rome:20270106T133000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Basket]
@@ -1319,15 +1319,15 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T133000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T133000
 DTEND;TZID=Europe/Rome:20270106T140000
 SUMMARY:Ep.15 [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\, tra highlights e interviste.
+DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\, tra highlights e interviste. Con Giulia Cicchine'.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T140000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T140000
 DTEND;TZID=Europe/Rome:20270106T160000
 SUMMARY:Houston Rockets - Minnesota Timberwolves [Sky Sport Basket]
@@ -1335,7 +1335,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Timberwolves NBA. - Il rendimento del d
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T160000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T160000
 DTEND;TZID=Europe/Rome:20270106T163000
 SUMMARY:Speciale Lebron James [Sky Sport Basket]
@@ -1343,7 +1343,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T163000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T163000
 DTEND;TZID=Europe/Rome:20270106T183000
 SUMMARY:Siauliai - Reyer Venezia [Sky Sport Basket]
@@ -1351,7 +1351,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Eurocup. - Siauliai - Reyer Venezia
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T183000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T183000
 DTEND;TZID=Europe/Rome:20270106T184500
 SUMMARY:Ep.24 [Sky Sport Basket]
@@ -1359,7 +1359,7 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T190000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T190000
 DTEND;TZID=Europe/Rome:20270106T210000
 SUMMARY:Roma SPQR - PAOK mateco: BC Roma SPQR - PAOK Thessaloniki [Sky Sport Basket]
@@ -1367,7 +1367,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... BC Roma SPQR - PAOK Thessaloniki Eurocu
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T210000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T210000
 DTEND;TZID=Europe/Rome:20270106T230000
 SUMMARY:Houston Rockets - Minnesota Timberwolves [Sky Sport Basket]
@@ -1375,7 +1375,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Timberwolves NBA. - Il rendimento del d
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T230000-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T230000
 DTEND;TZID=Europe/Rome:20270106T231500
 SUMMARY:Ep.24 [Sky Sport Basket]
@@ -1383,15 +1383,15 @@ DESCRIPTION:Categoria: Sport/Basket\nIl programma di approfondimento sulla palla
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T231500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T231500
 DTEND;TZID=Europe/Rome:20270106T234500
 SUMMARY:Ep.15 [Sky Sport Basket]
-DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\, tra highlights e interviste.
+DESCRIPTION:Categoria: Sport/Basket\nIl riassunto della giornata di campionato\, tra highlights e interviste. Con Giulia Cicchine'.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T234500-SkySportBasket.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T234500
 DTEND;TZID=Europe/Rome:20270107T014500
 SUMMARY:Bertram Derthona Tortona - Cedevita Olimpija Ljubljana [Sky Sport Basket]
@@ -1399,7 +1399,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Olimpija Ljubljana Eurocup. - From Pala
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T070000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T070000
 DTEND;TZID=Europe/Rome:20261231T084500
 SUMMARY:Basket Euro 1999 Finale Italia - Spagna [Sky Sport Legend]
@@ -1407,7 +1407,7 @@ DESCRIPTION:Categoria: Sport/Basket\nVivi le emozioni delle migliori partite di 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T141500-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T141500
 DTEND;TZID=Europe/Rome:20270101T163000
 SUMMARY:Basket: Virtus Bologna - AEK Atene [Sky Sport Legend]
@@ -1415,55 +1415,55 @@ DESCRIPTION:Categoria: Sport/Basket\nEurolega 1998\, Finale - Virtus Bologna - A
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T101500-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T101500
 DTEND;TZID=Europe/Rome:20270102T114500
 SUMMARY:The Lost Dreamteam [Sky Sport Legend]
 DESCRIPTION:Categoria: Sport/Basket\nTra fine anni '80 e inizio '90 la Jugoslavia del basket domina il mondo\, ma la guerra spezza squadra e Paese. Il regista Jure Pavlovic racconta quel sogno interrotto.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T174500-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T174500
-DTEND;TZID=Europe/Rome:20270103T191500
+UID:20270103T175000-SkySportLegend.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T175000
+DTEND;TZID=Europe/Rome:20270103T192000
 SUMMARY:The Lost Dreamteam [Sky Sport Legend]
 DESCRIPTION:Categoria: Sport/Basket\nTra fine anni '80 e inizio '90 la Jugoslavia del basket domina il mondo\, ma la guerra spezza squadra e Paese. Il regista Jure Pavlovic racconta quel sogno interrotto.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T033000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T033000
+UID:20270104T033500-SkySportLegend.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T033500
 DTEND;TZID=Europe/Rome:20270104T050000
 SUMMARY:The Lost Dreamteam [Sky Sport Legend]
 DESCRIPTION:Categoria: Sport/Basket\nTra fine anni '80 e inizio '90 la Jugoslavia del basket domina il mondo\, ma la guerra spezza squadra e Paese. Il regista Jure Pavlovic racconta quel sogno interrotto.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T113000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T113000
-DTEND;TZID=Europe/Rome:20270104T130000
+UID:20270104T114000-SkySportLegend.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T114000
+DTEND;TZID=Europe/Rome:20270104T130500
 SUMMARY:The Lost Dreamteam [Sky Sport Legend]
 DESCRIPTION:Categoria: Sport/Basket\nTra fine anni '80 e inizio '90 la Jugoslavia del basket domina il mondo\, ma la guerra spezza squadra e Paese. Il regista Jure Pavlovic racconta quel sogno interrotto.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T140000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T140000
-DTEND;TZID=Europe/Rome:20270104T160000
+UID:20270104T135500-SkySportLegend.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T135500
+DTEND;TZID=Europe/Rome:20270104T155500
 SUMMARY:Basket: Virtus Bologna - AEK Atene [Sky Sport Legend]
 DESCRIPTION:Categoria: Sport/Basket\nEurolega 1998\, Finale - Virtus Bologna - AEK Atene
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T181500-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T181500
-DTEND;TZID=Europe/Rome:20270104T200000
+DTEND;TZID=Europe/Rome:20270104T195500
 SUMMARY:Basket Euro 1999 Finale Italia - Spagna [Sky Sport Legend]
 DESCRIPTION:Categoria: Sport/Basket\nVivi le emozioni delle migliori partite di basket.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T004500-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T004500
 DTEND;TZID=Europe/Rome:20270105T021500
 SUMMARY:The Lost Dreamteam [Sky Sport Legend]
@@ -1471,7 +1471,7 @@ DESCRIPTION:Categoria: Sport/Basket\nTra fine anni '80 e inizio '90 la Jugoslavi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T161500-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T161500
 DTEND;TZID=Europe/Rome:20270105T183000
 SUMMARY:Eurolega 2001: Bologna - Tau [Sky Sport Legend]
@@ -1479,7 +1479,7 @@ DESCRIPTION:Categoria: Sport/Basket\nEurolega 2001: Bologna - Tau
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T210000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T210000
 DTEND;TZID=Europe/Rome:20270105T223000
 SUMMARY:The Lost Dreamteam [Sky Sport Legend]
@@ -1487,7 +1487,7 @@ DESCRIPTION:Categoria: Sport/Basket\nTra fine anni '80 e inizio '90 la Jugoslavi
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T050000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T050000
 DTEND;TZID=Europe/Rome:20270106T064500
 SUMMARY:Basket Euro 1999 Finale Italia - Spagna [Sky Sport Legend]
@@ -1495,47 +1495,47 @@ DESCRIPTION:Categoria: Sport/Basket\nVivi le emozioni delle migliori partite di 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T170000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T170000
 DTEND;TZID=Europe/Rome:20270102T173000
 SUMMARY:Speciale Lebron James [Sky Sport Max]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T080000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T080000
-DTEND;TZID=Europe/Rome:20270103T100000
+UID:20270103T074000-SkySportMax.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T074000
+DTEND;TZID=Europe/Rome:20270103T095500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Max]
 DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby italiano che conta per la classifica: si sfidano\, nell'imbattuta nuova arena di Bologna\, due squadre di nuovo in corsa per la post season. TC: De Rosa-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T153000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T153000
-DTEND;TZID=Europe/Rome:20270103T160000
+UID:20270103T152000-SkySportMax.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T152000
+DTEND;TZID=Europe/Rome:20270103T155500
 SUMMARY:Speciale Lebron James [Sky Sport Max]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T230000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T230000
+UID:20270103T225500-SkySportMax.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T225500
 DTEND;TZID=Europe/Rome:20270104T010000
 SUMMARY:Reggio Emilia - Roma Basketball [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Basket\n... Serie A Basket. - Dal PalaBigi di Reggio Emilia\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Al PalaBigi si gioca una sfida fra due squadre con lo stesso record\, 4 vittorie e 9 sconfitte\, e che cercano allontanare la zona pericolosa della classifica. Telecronaca: Solaini-Soragna.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T130000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T130000
-DTEND;TZID=Europe/Rome:20270104T150000
+UID:20270104T130500-SkySportMax.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T130500
+DTEND;TZID=Europe/Rome:20270104T145500
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Basket\n... A Basket. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T213000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T213000
 DTEND;TZID=Europe/Rome:20270106T220000
 SUMMARY:Speciale Lebron James [Sky Sport Max]
@@ -1543,7 +1543,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T191500-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T191500
 DTEND;TZID=Europe/Rome:20270103T200000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Mix]
@@ -1551,15 +1551,15 @@ DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA:
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T010000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T010000
-DTEND;TZID=Europe/Rome:20270105T030000
+DTEND;TZID=Europe/Rome:20270105T030500
 SUMMARY:Umana Reyer Venezia - Armani Olimpia Milano [Sky Sport Mix]
 DESCRIPTION:Categoria: Sport/Basket\n... Milano Serie A Basket. - Al Taliercio va in scena la rivincita dell'ultima finale scudetto e della piu' recente finale di Supercoppa fra due squadre reduci da una bella settimana europea. Telecronaca: De Rosa-Meneghin.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T010000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T010000
 DTEND;TZID=Europe/Rome:20270106T030000
 SUMMARY:Virtus Bologna - Real Madrid [Sky Sport Mix]
@@ -1567,7 +1567,7 @@ DESCRIPTION:Categoria: Sport/Basket\nForte di tre vittorie di fila\, la Virtus t
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T183000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T183000
 DTEND;TZID=Europe/Rome:20270106T203000
 SUMMARY:Bertram Derthona Tortona - Cedevita Olimpija Ljubljana [Sky Sport Mix]
@@ -1575,7 +1575,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Cedevita Olimpija Ljubljana Eurocup. - 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T203000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T203000
 DTEND;TZID=Europe/Rome:20270106T210000
 SUMMARY:Speciale Lebron James [Sky Sport Mix]
@@ -1583,7 +1583,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T005500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T005500
 DTEND;TZID=Europe/Rome:20261231T030500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Uno]
@@ -1591,7 +1591,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T073500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T073500
 DTEND;TZID=Europe/Rome:20261231T095000
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Uno]
@@ -1599,7 +1599,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20261231T142500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20261231T142500
 DTEND;TZID=Europe/Rome:20261231T163500
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Uno]
@@ -1607,7 +1607,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T050000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T050000
 DTEND;TZID=Europe/Rome:20270101T070000
 SUMMARY:Virtus Bologna - Olimpia Milano [Sky Sport Uno]
@@ -1615,7 +1615,7 @@ DESCRIPTION:Categoria: Sport/Basket\nL'Eurolega saluta il 2026 con un derby ital
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T120000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T120000
 DTEND;TZID=Europe/Rome:20270101T123500
 SUMMARY:Speciale Lebron James [Sky Sport Uno]
@@ -1623,7 +1623,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T162000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270101T162000
 DTEND;TZID=Europe/Rome:20270101T165000
 SUMMARY:Speciale Lebron James [Sky Sport Uno]
@@ -1631,39 +1631,39 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T105500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270102T105500
 DTEND;TZID=Europe/Rome:20270102T113000
 SUMMARY:Speciale Lebron James [Sky Sport Uno]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T100000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T100000
+UID:20270103T095500-SkySportUno.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T095500
 DTEND;TZID=Europe/Rome:20270103T103000
 SUMMARY:Speciale Lebron James [Sky Sport Uno]
 DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la parabola di LeBron James attraverso le parole dell'autore afroamericano Hanif Abdurraqib tratte dal suo ultimo libro "Elevazione" (Neri Pozza)
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T103000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T103000
-DTEND;TZID=Europe/Rome:20270103T110000
+DTEND;TZID=Europe/Rome:20270103T105000
 SUMMARY:Prepartita [Sky Sport Uno]
 DESCRIPTION:Categoria: Sport/Basket\n... Serie A. - In attesa della sfida fra Napoli e Virtus Bologna\, Giulia Cicchine' e Davide Pessina\, con le interviste di Gaia Accoto\, analizzano la quattordicesima giornata di serie A.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T110000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270103T110000
+UID:20270103T105000-SkySportUno.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270103T105000
 DTEND;TZID=Europe/Rome:20270103T130000
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Basket\n... Bologna Lega Basket Serie A. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Bologna Lega Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T130000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T130000
 DTEND;TZID=Europe/Rome:20270103T131500
 SUMMARY:Postpartita [Sky Sport Uno]
@@ -1671,7 +1671,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Serie A. - La partita fra Napoli e Virt
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T131500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T131500
 DTEND;TZID=Europe/Rome:20270103T134500
 SUMMARY:Speciale Lebron James [Sky Sport Uno]
@@ -1679,7 +1679,7 @@ DESCRIPTION:Categoria: Sport/Basket\nMauro Bevacqua e Carlo Annese raccontano la
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T220000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270103T220000
 DTEND;TZID=Europe/Rome:20270104T010000
 SUMMARY:Denver Nuggets - Detroit Pistons [Sky Sport Uno]
@@ -1687,39 +1687,39 @@ DESCRIPTION:Categoria: Sport/Basket\n... Pistons NBA. - Dalla Ball Arena di Denv
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T050000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T050000
 DTEND;TZID=Europe/Rome:20270104T070000
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Basket\n... A Basket. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T130000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270104T130000
-DTEND;TZID=Europe/Rome:20270104T150000
+DTEND;TZID=Europe/Rome:20270104T145500
 SUMMARY:Napoli Basket - Virtus Bologna [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Basket\n... A Basket. - Dal PalaBarbuto\, Napoli\, Italia.
+DESCRIPTION:Categoria: Sport/Basket\n... Basket Serie A. - Un'inedita sfida al vertice scuote Il terzultimo turno di andata: la Virtus per consolidare il primo posto\, Napoli per insidiarlo e intanto difendere la sua seconda posizione. TC: De Rosa-Pessina.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T150000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
-DTSTART;TZID=Europe/Rome:20270104T150000
-DTEND;TZID=Europe/Rome:20270104T154500
+UID:20270104T145500-SkySportUno.it@SD@skysport-epg
+DTSTAMP:20261231T194020Z
+DTSTART;TZID=Europe/Rome:20270104T145500
+DTEND;TZID=Europe/Rome:20270104T154000
 SUMMARY:Più di una promessa - Il viaggio Di Luigi Suigo [Sky Sport Uno]
 DESCRIPTION:Categoria: Sport/Basket\n... Luigi Suigo. - Da Tradate al sogno NBA: il viaggio umano e sportivo di Luigi Suigo\, giovane promessa del basket italiano\, raccontato attraverso la sua voce e le testimonianze di chi lo ha visto crescere.
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T000000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270105T000000
-DTEND;TZID=Europe/Rome:20270105T030000
+DTEND;TZID=Europe/Rome:20270105T030500
 SUMMARY:Indiana Pacers - Chicago Bulls [Sky Sport Uno]
 DESCRIPTION:Categoria: Sport/Basket\n... Bulls NBA. - Sfida tra due squadre della Central Division e occhi puntati sulla matricola dei Bulls Caleb Wilson\, rientrato dopo un infortunio alla mano. Telecronaca in lingua originale
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T010000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T010000
 DTEND;TZID=Europe/Rome:20270106T040000
 SUMMARY:Houston Rockets - Minnesota Timberwolves [Sky Sport Uno]
@@ -1727,7 +1727,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Minnesota Timberwolves NBA. - Il rendim
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T163000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T163000
 DTEND;TZID=Europe/Rome:20270106T183000
 SUMMARY:Siauliai - Reyer Venezia [Sky Sport Uno]
@@ -1735,7 +1735,7 @@ DESCRIPTION:Categoria: Sport/Basket\n... Eurocup. - Siauliai - Reyer Venezia
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T183000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20261231T053544Z
+DTSTAMP:20261231T194020Z
 DTSTART;TZID=Europe/Rome:20270106T183000
 DTEND;TZID=Europe/Rome:20270106T190000
 SUMMARY:Speciale Lebron James [Sky Sport Uno]
