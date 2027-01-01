@@ -3,13 +3,7 @@
     "required": [
       "diretta",
       "live",
-      "in diretta",
-      "gara",
-      "qualifiche",
-      "sprint",
-      "match",
-      "gp di",
-      "gran premio"
+      "in diretta"
     ],
     "include": [],
     "exclude": [
