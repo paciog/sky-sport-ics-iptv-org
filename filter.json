@@ -1,32 +1,62 @@
 {
-   "required": [
-    "diretta",
-    "live",
-    "in diretta",
-    "gara",
-    "sprint",
-    "match",
-    "gp di",
-    "gran premio"
-  ],
-   "include": [
-    "diretta",
-    "basket",
-    "nba",
-    "nfl",
-    "formula 1",
-    "f1",
-    "motogp",
-    "tennis",
-    "atp"
-  ],
-  "exclude": [
-    "replica",
-    "sky sport 24",
-    "calciomercato",
-    "highlights",
-    "studio",
-    "paddock live",
-    "calcio"
-  ]
+  "Diretta": {
+    "required": [
+      "diretta",
+      "live",
+      "in diretta",
+      "gara",
+      "qualifiche",
+      "sprint",
+      "match",
+      "gp di",
+      "gran premio"
+    ],
+    "include": [
+       "basket",
+      "pallacanestro",
+      "nba",
+      "eurolega",
+      "euroleague",
+      "eurocup",
+      "serie a basket",
+      "lba",
+      "fiba",
+      "formula 1",
+      "f1",
+      "motogp",
+      "serie a",
+      "champions league",
+      "tennis",
+      "atp",
+      "wta"
+    ],
+    "exclude": [
+      "replica",
+      "sintesi",
+      "highlights",
+      "paddock live",
+      "pre partita",
+      "post partita",
+      "studio",
+      "speciale",
+      "rubrica",
+      "intervista",
+      "best of"
+    ]
+  },
+  "Basket": {
+    "required": [],
+    "include": [
+      "basket",
+      "pallacanestro",
+      "nba",
+      "eurolega",
+      "euroleague",
+      "eurocup",
+      "serie a basket",
+      "lba",
+      "fiba"
+    ],
+    "exclude": []
+  }
 }
