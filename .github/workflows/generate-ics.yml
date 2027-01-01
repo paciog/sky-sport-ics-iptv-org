@@ -43,7 +43,7 @@ jobs:
         run: |
           rm -rf epg-tool
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
-          git add sky_sport.ics guide.xml channels.xml
+          git config user.email "github-a
+          git add basket_in_TV.ics sport_TV_Diretta.ics sky_sport.ics guide.xml channels.xml
           git commit -m "Aggiornamento automatico palinsesto Sport in TV" || exit 0
           git push
