@@ -20,21 +20,23 @@ def escape_ics_text(text):
 
 def load_filters(filepath="filter.json"):
     if not os.path.exists(filepath):
-        return [], []
+        return [], [], []
     with open(filepath, "r", encoding="utf-8") as f:
         data = json.load(f)
         if isinstance(data, list):
             # Retrocompatibilità se il file contiene solo una lista semplice
-            return [], [w.lower().strip() for w in data if isinstance(w, str) and w.strip()]
+            return [], [], [w.lower().strip() for w in data if isinstance(w, str) and w.strip()]
         
+        required_raw = data.get("required", [])
         include_raw = data.get("include", [])
         exclude_raw = data.get("exclude", [])
         
+        required = [w.lower().strip() for w in required_raw if isinstance(w, str) and w.strip()]
         included = [w.lower().strip() for w in include_raw if isinstance(w, str) and w.strip()]
         excluded = [w.lower().strip() for w in exclude_raw if isinstance(w, str) and w.strip()]
-        return included, excluded
+        return required, included, excluded
 
-included_words, excluded_words = load_filters("filter.json")
+required_words, included_words, excluded_words = load_filters("filter.json")
 
 tree = ET.parse("guide.xml")
 root = tree.getroot()
@@ -59,6 +61,10 @@ ics_lines = [
 dtstamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
 for prog in root.findall("programme"):
+    # Esclude a priori se è esplicitamente marcato come replica nello standard XMLTV
+    if prog.find("previously-shown") is not None:
+        continue
+
     start = parse_xmltv_date(prog.get("start"))
     stop = parse_xmltv_date(prog.get("stop"))
     ch_id = prog.get("channel")
@@ -80,8 +86,16 @@ for prog in root.findall("programme"):
     desc_el = prog.find("desc")
     desc = desc_el.text.strip() if desc_el is not None and desc_el.text else ""
 
-    # Ricerca su titolo, sottotitolo e categoria (case-insensitive)
+    # Testi per la ricerca (case-insensitive)
     searchable_text = f"{title} {subtitle} {category_str}".lower()
+    full_searchable_text = f"{searchable_text} {desc}".lower()
+
+    # 0. Controllo "required" (in OR): verifica tag <live /> o parole chiave in titolo/sottotitolo/categoria/descrizione
+    is_live_tag = prog.find("live") is not None
+    if required_words:
+        has_required_word = any(word in full_searchable_text for word in required_words)
+        if not (is_live_tag or has_required_word):
+            continue
 
     # 1. Mantiene l'evento solo se contiene almeno una parola in "include"
     if included_words and not any(word in searchable_text for word in included_words):
