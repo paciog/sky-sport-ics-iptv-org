@@ -11,24 +11,7 @@
       "gp di",
       "gran premio"
     ],
-    "include": [
-       "basket",
-      "pallacanestro",
-      "nba",
-      "eurolega",
-      "euroleague",
-      "eurocup",
-      "serie a basket",
-      "lba",
-      "fiba",
-      "formula 1",
-      "f1",
-      "motogp",
-      "serie a",
-      "champions league",
-      "tennis",
-      "atp",
-      "wta"
+    "include": ]
     ],
     "exclude": [
       "replica",
