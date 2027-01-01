@@ -38,7 +38,7 @@ def load_filters(filepath="filter.json"):
                 }
         return parsed_filters
 
-def generate_calendar(root, channels, calendar_name, rules, dtstamp):
+def generate_calendar(root, channels, calendar_name, filename, rules, dtstamp):
     required_words = rules["required"]
     included_words = rules["include"]
     excluded_words = rules["exclude"]
@@ -123,8 +123,6 @@ def generate_calendar(root, channels, calendar_name, rules, dtstamp):
 
     ics_lines.append("END:VCALENDAR")
 
-    # Crea il nome del file sostituendo gli spazi con underscore
-    filename = f"{calendar_name.replace(' ', '_')}.ics"
     with open(filename, "w", encoding="utf-8") as f:
         f.write("\n".join(ics_lines))
     print(f"Generato: {filename} (Calendario: {calendar_name})")
@@ -147,15 +145,15 @@ def main():
 
     dtstamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
-    # Mappatura tra le chiavi di filter.json e i nomi desiderati dei calendari
+    # Configurazione esplicita: "Chiave JSON": ("Nome Calendario", "nome_file.ics")
     calendars_config = {
-        "Diretta": "sport TV Diretta",
-        "Basket": "basket in TV"
+        "Diretta": ("Diretta", "sport_TV_Diretta.ics"),
+        "Basket": ("Basket", "basket_in_TV.ics")
     }
 
-    for filter_key, cal_name in calendars_config.items():
+    for filter_key, (cal_name, file_name) in calendars_config.items():
         if filter_key in filters:
-            generate_calendar(root, channels, cal_name, filters[filter_key], dtstamp)
+            generate_calendar(root, channels, cal_name, file_name, filters[filter_key], dtstamp)
         else:
             print(f"Attenzione: sezione '{filter_key}' non trovata in filter.json")
 
