@@ -6,56 +6,8 @@ NAME:Diretta
 X-WR-CALNAME:Diretta
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
-UID:20270101T192500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270101T192500
-DTEND;TZID=Europe/Rome:20270101T195500
-SUMMARY:Napoli - Club Bruges [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Calcio\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T160000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T160000
-DTEND;TZID=Europe/Rome:20270102T162500
-SUMMARY:Napoli - Club Bruges [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Calcio\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T172500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T172500
-DTEND;TZID=Europe/Rome:20270102T193000
-SUMMARY:Bournemouth - Aston Villa [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Calcio\n... Premier League. - Il Bournemouth ha ritrovato contro il Crystal Palace una vittoria che mancava da un mese\, l'Aston Villa vuole cancellare la sconfitta contro il Liverpool. Telecronaca di Federico Zancan
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T213000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270103T213000
-DTEND;TZID=Europe/Rome:20270103T220000
-SUMMARY:Napoli - Club Bruges [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Calcio\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T033000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270105T033000
-DTEND;TZID=Europe/Rome:20270105T040000
-SUMMARY:Napoli - Club Bruges [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Calcio\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270101T183000
-DTEND;TZID=Europe/Rome:20270101T190000
-SUMMARY:Campo Aperto [Sky Sport24]
-DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre di Serie A con collegamenti live\, interviste e ospiti in studio.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T110000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270102T110000
 DTEND;TZID=Europe/Rome:20270102T113000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -63,7 +15,7 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T113000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270102T113000
 DTEND;TZID=Europe/Rome:20270102T120000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -71,23 +23,15 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T123000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270102T123000
 DTEND;TZID=Europe/Rome:20270102T130000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T130000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T130000
-DTEND;TZID=Europe/Rome:20270102T140000
-SUMMARY:Sabato Casa Dello Sport Day Prepartita [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nFormazioni ufficiali e collegamenti in diretta con gli inviati sui campi di Serie A. News live dai principali eventi del sabato di Sky Sport.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T140000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270102T140000
 DTEND;TZID=Europe/Rome:20270102T143000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -95,7 +39,7 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T150000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270102T150000
 DTEND;TZID=Europe/Rome:20270102T153000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -103,23 +47,15 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T153000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270102T153000
 DTEND;TZID=Europe/Rome:20270102T155000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T155000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T155000
-DTEND;TZID=Europe/Rome:20270102T170000
-SUMMARY:Sabato Casa Dello Sport Day Superpost [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nAnalisi post-partita\, conferenza stampa e news live dagli inviati sui campi di Serie A\, oltre agli highlights dei migliori eventi Sky Sport del sabato.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T173000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270102T173000
 DTEND;TZID=Europe/Rome:20270102T180000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -127,7 +63,7 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T113000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270103T113000
 DTEND;TZID=Europe/Rome:20270103T120000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -135,7 +71,7 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T130000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270103T130000
 DTEND;TZID=Europe/Rome:20270103T133000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -143,194 +79,10 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T170000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
+DTSTAMP:20270101T203900Z
 DTSTART;TZID=Europe/Rome:20270103T170000
 DTEND;TZID=Europe/Rome:20270103T173000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270104T183000
-DTEND;TZID=Europe/Rome:20270104T190000
-SUMMARY:Campo Aperto [Sky Sport24]
-DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre di Serie A con collegamenti live\, interviste e ospiti in studio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T190000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270104T190000
-DTEND;TZID=Europe/Rome:20270104T193000
-SUMMARY:Campo Aperto [Sky Sport24]
-DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre di Serie A con collegamenti live\, interviste e ospiti in studio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270105T183000
-DTEND;TZID=Europe/Rome:20270105T190000
-SUMMARY:Campo Aperto [Sky Sport24]
-DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre di Serie A con collegamenti live\, interviste e ospiti in studio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270106T183000
-DTEND;TZID=Europe/Rome:20270106T190000
-SUMMARY:Campo Aperto [Sky Sport24]
-DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre di Serie A con collegamenti live\, interviste e ospiti in studio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270107T183000
-DTEND;TZID=Europe/Rome:20270107T190000
-SUMMARY:Campo Aperto [Sky Sport24]
-DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre di Serie A con collegamenti live\, interviste e ospiti in studio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T190000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270107T190000
-DTEND;TZID=Europe/Rome:20270107T193000
-SUMMARY:Campo Aperto [Sky Sport24]
-DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre di Serie A con collegamenti live\, interviste e ospiti in studio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T201000-SkySport252.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270105T201000
-DTEND;TZID=Europe/Rome:20270105T233000
-SUMMARY:Sunderland - Liverpool [Sky Sport]
-DESCRIPTION:Categoria: Sport/Calcio\nCalcio Premier League 20a giornata. Calcio d'inizio ore 21:15
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T110000-SkySport257.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270103T110000
-DTEND;TZID=Europe/Rome:20270103T150000
-SUMMARY:Cavese - Bari (diretta) [Sky Sport]
-DESCRIPTION:Categoria: Sport/Calcio\nCod. 423660 - Serie C - 20a giornata. Calcio d'inizio ore 12.30.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T110000-SkySport259.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270103T110000
-DTEND;TZID=Europe/Rome:20270103T150000
-SUMMARY:Lumezzane - Ospitaletto F. (diretta) [Sky Sport]
-DESCRIPTION:Categoria: Sport/Calcio\nCod. 422497 - Serie C - 20a giornata. Calcio d'inizio ore 12.30.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T221000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270101T221000
-DTEND;TZID=Europe/Rome:20270101T223500
-SUMMARY:Liverpool\, Football and Music [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Calcio\n... Canio Premier Special. - Viaggio a Liverpool\, una citta' dove il legame tra calcio e musica supera ogni limite. Qui\, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica\, tra cui il porto.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T052500-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T052500
-DTEND;TZID=Europe/Rome:20270102T055000
-SUMMARY:Liverpool\, Football and Music [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Calcio\n... Canio Premier Special. - Viaggio a Liverpool\, una citta' dove il legame tra calcio e musica supera ogni limite. Qui\, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica\, tra cui il porto.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T130000-SkySportCalcio.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T130000
-DTEND;TZID=Europe/Rome:20270102T135500
-SUMMARY:Sabato Casa Dello Sport Day Prepartita [Sky Sport Calcio]
-DESCRIPTION:Categoria: Sport/Calcio\n... Day Prepartita. - Formazioni ufficiali e collegamenti in diretta con gli inviati sui campi di Serie A. News live dai principali eventi del sabato di Sky Sport.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T160000-SkySportCalcio.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T160000
-DTEND;TZID=Europe/Rome:20270102T162000
-SUMMARY:Sabato Casa Dello Sport Day Superpost [Sky Sport Calcio]
-DESCRIPTION:Categoria: Sport/Calcio\n... Day Superpost. - Analisi post-partita\, conferenza stampa e news live dagli inviati sui campi di Serie A\, oltre agli highlights dei migliori eventi Sky Sport del sabato.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T112000-SkySportCalcio.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270103T112000
-DTEND;TZID=Europe/Rome:20270103T132000
-SUMMARY:Cavese - Bari (diretta) [Sky Sport Calcio]
-DESCRIPTION:Categoria: Sport/Calcio\n... Serie C. - Tutte le partite del campionato di Serie C italiano.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T133000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270107T133000
-DTEND;TZID=Europe/Rome:20270107T153000
-SUMMARY:Milan - Liverpool 2007 [Sky Sport Legend]
-DESCRIPTION:Categoria: Sport/Calcio\n... Champions League Story. - Riviviamo i momenti piu' esaltanti di questa competizione attraverso le partite piu' interessanti. Buon divertimento!
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T220000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270107T220000
-DTEND;TZID=Europe/Rome:20270108T000000
-SUMMARY:Milan - Liverpool 2007 [Sky Sport Legend]
-DESCRIPTION:Categoria: Sport/Calcio\n... Champions League Story. - Riviviamo i momenti piu' esaltanti di questa competizione attraverso le partite piu' interessanti. Buon divertimento!
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T083000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270101T083000
-DTEND;TZID=Europe/Rome:20270101T101500
-SUMMARY:Aston Villa - Liverpool [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Calcio\nDal Villa Park di Birmingham\, Inghilterra.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T145500-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T145500
-DTEND;TZID=Europe/Rome:20270102T170000
-SUMMARY:Liverpool - Coventry City [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Calcio\n... Premier League. - Reds con 8 punti in 4 giornate. -8 dall'Arsenal. Coventry quartultimo con appena un punto in 5 giornate. Ha perso le ultime 4 sfide di Premier a Liverpool. TC: Nicolo' Ramella
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T112000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270103T112000
-DTEND;TZID=Europe/Rome:20270103T132000
-SUMMARY:Lumezzane - Ospitaletto F. (diretta) [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Calcio\n... (diretta) Serie C. - Dal Nuovo Stadio Comunale di Lumezzane\, Lombardia\, Italia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T223000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270106T223000
-DTEND;TZID=Europe/Rome:20270106T230000
-SUMMARY:Liverpool\, Football and Music [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Calcio\n... Canio Premier Special. - Viaggio a Liverpool\, una citta' dove il legame tra calcio e musica supera ogni limite. Qui\, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica\, tra cui il porto.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T172500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270102T172500
-DTEND;TZID=Europe/Rome:20270102T193000
-SUMMARY:Bournemouth - Aston Villa [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Calcio\n... Premier League. - Il Bournemouth ha ritrovato contro il Crystal Palace una vittoria che mancava da un mese\, l'Aston Villa vuole cancellare la sconfitta contro il Liverpool. Telecronaca di Federico Zancan
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T190000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270106T190000
-DTEND;TZID=Europe/Rome:20270106T193000
-SUMMARY:Liverpool\, Football and Music [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Calcio\n... Canio Premier Special. - Viaggio a Liverpool\, una citta' dove il legame tra calcio e musica supera ogni limite. Qui\, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica\, tra cui il porto.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T193000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T193657Z
-DTSTART;TZID=Europe/Rome:20270106T193000
-DTEND;TZID=Europe/Rome:20270106T213000
-SUMMARY:20ga Diretta Gol [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Calcio\n... League. - Diretta Gol
 END:VEVENT
 END:VCALENDAR
