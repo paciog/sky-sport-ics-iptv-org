@@ -1,8 +1,24 @@
 {
+   "required": [
+    "diretta",
+    "live",
+    "in diretta",
+    "gara",
+    "sprint",
+    "match",
+    "gp di",
+    "gran premio"
+  ],
    "include": [
     "diretta",
     "basket",
-    "nba"
+    "nba",
+    "nfl",
+    "formula 1",
+    "f1",
+    "motogp",
+    "tennis",
+    "atp"
   ],
   "exclude": [
     "replica",
