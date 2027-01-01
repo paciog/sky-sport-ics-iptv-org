@@ -6,264 +6,56 @@ NAME:Diretta
 X-WR-CALNAME:Diretta
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
-UID:20270101T131500-RaiSport.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T131500
-DTEND;TZID=Europe/Rome:20270101T150000
-SUMMARY:Stag. 2026 - Sci di Fondo [RAI Sport]
-DESCRIPTION:Categoria: Intrattenimento/Intrattenimento\nSt2026 Les Rousses: Sprint a tecnica classica - Si apre a Les Rousses\, in Francia\, la 21 edizione del Tour de Ski\, prestigiosa competizione della Coppa del Mondo di sci di fondo 2026-2027. Uomini e donne si sfidano nella sprint a tecnica classi...
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T153000-RaiSport.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T153000
-DTEND;TZID=Europe/Rome:20270101T163000
-SUMMARY:Stag. 2026 - Salto con gli Sci [RAI Sport]
-DESCRIPTION:Categoria: Intrattenimento/Intrattenimento\nSt2026 2a tappa: Garmisch - La Tourne'e dei Quattro Trampolini prosegue a Garmisch-Partenkirchen con la tradizionale gara di Capodanno sul trampolino olimpico HS142.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T233500-RaiSport.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T233500
-DTEND;TZID=Europe/Rome:20270102T012000
-SUMMARY:Sci di Fondo [RAI Sport]
-DESCRIPTION:Categoria: Intrattenimento/Intrattenimento\nSci di Fondo: Coppa del Mondo 2026/27 - Les Rousses Sprint M.le/F.le a tecn. Classica
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T092500-RaiSport.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T092500
-DTEND;TZID=Europe/Rome:20270102T102500
-SUMMARY:Stag. 2026 - Sci di Fondo [RAI Sport]
-DESCRIPTION:Categoria: Intrattenimento/Intrattenimento\nSt2026 Les Rousses: 20 km Mass Start femminile (tecnica classica) - Dopo la prova sprint\, il Tour de Ski prosegue a Les Rousses\, sulle montagne del Giura francese. Le fondiste si affrontano nella 20 km a tecnica classica con partenza in massa\, valida per la classif...
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T002500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T002500
-DTEND;TZID=Europe/Rome:20270101T023500
-SUMMARY:GP Giappone: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nTerza gara della stagione sulla mitica pista di Suzuka: la Mercedes ha vinto i primi due GP\, la Ferrari non trionfa in Giappone dal 2004. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T023500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T023500
-DTEND;TZID=Europe/Rome:20270101T050000
-SUMMARY:GP Messico: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nE' la gara che puo' assegnare il titolo a Kimi Antonelli: gli basta conquistare 2 punti per diventare campione del mondo! Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T070000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T070000
-DTEND;TZID=Europe/Rome:20270101T091000
-SUMMARY:GP Stati Uniti: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nA Austin il primo match point per Kimi Antonelli: anche se le probabilita' non sono tante\, in Texas puo' gia' laurearsi campione del mondo. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T091000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T091000
-DTEND;TZID=Europe/Rome:20270101T114500
-SUMMARY:GP Messico: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nE' la gara che puo' assegnare il titolo a Kimi Antonelli: gli basta conquistare 2 punti per diventare campione del mondo! Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270101T192500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270101T192500
 DTEND;TZID=Europe/Rome:20270101T195500
 SUMMARY:Napoli - Club Bruges [Sky Sport 4K]
 DESCRIPTION:Categoria: Sport/Calcio\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T020000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T020000
-DTEND;TZID=Europe/Rome:20270102T031000
-SUMMARY:GP Qatar: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nPenultima gara della stagione sulla pista di Losail: la Ferrari cerca il riscatto mentre Antonelli va a caccia della decima vittoria. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T050000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T050000
-DTEND;TZID=Europe/Rome:20270102T060000
-SUMMARY:GP Qatar: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nPenultima gara della stagione sulla pista di Losail: la Ferrari cerca il riscatto mentre Antonelli va a caccia della decima vittoria. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T160000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T160000
 DTEND;TZID=Europe/Rome:20270102T162500
 SUMMARY:Napoli - Club Bruges [Sky Sport 4K]
 DESCRIPTION:Categoria: Sport/Calcio\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T162500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T162500
-DTEND;TZID=Europe/Rome:20270102T172500
-SUMMARY:GP Italia: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nA Monza la gara piu' veloce dell'anno: grande attesa per i padroni di casa\, le due Ferrari e il leader del mondiale Antonelli. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T172500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T172500
 DTEND;TZID=Europe/Rome:20270102T193000
 SUMMARY:Bournemouth - Aston Villa [Sky Sport 4K]
 DESCRIPTION:Categoria: Sport/Calcio\n... Premier League. - Il Bournemouth ha ritrovato contro il Crystal Palace una vittoria che mancava da un mese\, l'Aston Villa vuole cancellare la sconfitta contro il Liverpool. Telecronaca di Federico Zancan
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T082500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T082500
-DTEND;TZID=Europe/Rome:20270103T102000
-SUMMARY:GP Italia: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nA Monza la gara piu' veloce dell'anno: grande attesa per i padroni di casa\, le due Ferrari e il leader del mondiale Antonelli. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270103T213000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270103T213000
 DTEND;TZID=Europe/Rome:20270103T220000
 SUMMARY:Napoli - Club Bruges [Sky Sport 4K]
 DESCRIPTION:Categoria: Sport/Calcio\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T031500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T031500
-DTEND;TZID=Europe/Rome:20270104T041500
-SUMMARY:GP Abu Dhabi: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nUltima gara della stagione: Red Bull e McLaren si giocano il 3^ posto nei costruttori mentre la Ferrari cerca il riscatto. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T233000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T233000
-DTEND;TZID=Europe/Rome:20270105T012000
-SUMMARY:GP Qatar: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nPenultima gara della stagione sulla pista di Losail: la Ferrari cerca il riscatto mentre Antonelli va a caccia della decima vittoria. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T012000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T012000
-DTEND;TZID=Europe/Rome:20270105T033000
-SUMMARY:GP Abu Dhabi: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nUltima gara della stagione: Red Bull e McLaren si giocano il 3^ posto nei costruttori mentre la Ferrari cerca il riscatto. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270105T033000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270105T033000
 DTEND;TZID=Europe/Rome:20270105T040000
 SUMMARY:Napoli - Club Bruges [Sky Sport 4K]
 DESCRIPTION:Categoria: Sport/Calcio\n... League. - Azzurri al 28esimo posto con 4 punti dopo il 2-2 con il City. Brugge 13esimo a quota 9 dopo la sconfitta contro il Liverpool. Ha sempre perso nei 2 precedenti. TC: Ciarravano-Gobbi
 END:VEVENT
 BEGIN:VEVENT
-UID:20270105T040000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T040000
-DTEND;TZID=Europe/Rome:20270105T050000
-SUMMARY:GP Singapore: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nGara n^ 17 della stagione: tra le luci di Marina Bay Verstappen non ha mai vinto e negli ultimi 4 anni hanno trionfato 4 team diversi. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T101500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T101500
-DTEND;TZID=Europe/Rome:20270105T121500
-SUMMARY:GP Italia: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nA Monza la gara piu' veloce dell'anno: grande attesa per i padroni di casa\, le due Ferrari e il leader del mondiale Antonelli. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T121500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T121500
-DTEND;TZID=Europe/Rome:20270105T143000
-SUMMARY:GP Stati Uniti: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nA Austin il primo match point per Kimi Antonelli: anche se le probabilita' non sono tante\, in Texas puo' gia' laurearsi campione del mondo. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T083000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T083000
-DTEND;TZID=Europe/Rome:20270106T110000
-SUMMARY:GP Messico: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nE' la gara che puo' assegnare il titolo a Kimi Antonelli: gli basta conquistare 2 punti per diventare campione del mondo! Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T190000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T190000
-DTEND;TZID=Europe/Rome:20270106T200000
-SUMMARY:GP Abu Dhabi: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nUltima gara della stagione: Red Bull e McLaren si giocano il 3^ posto nei costruttori mentre la Ferrari cerca il riscatto. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T040000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T040000
-DTEND;TZID=Europe/Rome:20270107T050000
-SUMMARY:GP Qatar: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nPenultima gara della stagione sulla pista di Losail: la Ferrari cerca il riscatto mentre Antonelli va a caccia della decima vittoria. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T050000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T050000
-DTEND;TZID=Europe/Rome:20270107T070000
-SUMMARY:GP Gran Bretagna: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone Russell\, Norris e Hamilton giocano in casa ma il leader del mondiale Antonelli vuole tornare a vincere. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T070000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T070000
-DTEND;TZID=Europe/Rome:20270107T091500
-SUMMARY:GP Stati Uniti: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nA Austin il primo match point per Kimi Antonelli: anche se le probabilita' non sono tante\, in Texas puo' gia' laurearsi campione del mondo. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T091500-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T091500
-DTEND;TZID=Europe/Rome:20270107T113000
-SUMMARY:GP Las Vegas: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nMentre gli avversari lottano per il secondo posto nel mondiale\, Kimi Antonelli va a caccia della decima vittoria stagionale. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T153000-SkySport4K.it@UHD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T153000
-DTEND;TZID=Europe/Rome:20270107T180000
-SUMMARY:GP Cina: Gara [Sky Sport 4K]
-DESCRIPTION:Categoria: Sport/Motori\nSeconda gara della stagione: dopo la doppietta Mercedes a Melbourne chi trionfera' a Shanghai? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270101T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270101T183000
 DTEND;TZID=Europe/Rome:20270101T190000
 SUMMARY:Campo Aperto [Sky Sport24]
 DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre di Serie A con collegamenti live\, interviste e ospiti in studio.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T193000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T193000
-DTEND;TZID=Europe/Rome:20270101T200000
-SUMMARY:Casa dello Sport Internazionale [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nLe ultime notizie dai campi in Premier League e Bundesliga\, l'avvicinamento ai match con tutte le curiosita' e le voci dei protagonisti insieme a Federica Lodi e ai suoi ospiti.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T110000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T110000
 DTEND;TZID=Europe/Rome:20270102T113000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -271,23 +63,15 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T113000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T113000
 DTEND;TZID=Europe/Rome:20270102T120000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T120000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T120000
-DTEND;TZID=Europe/Rome:20270102T123000
-SUMMARY:Casa dello Sport Internazionale [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nLe ultime notizie dai campi in Premier League e Bundesliga\, l'avvicinamento ai match con tutte le curiosita' e le voci dei protagonisti insieme a Federica Lodi e ai suoi ospiti.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T123000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T123000
 DTEND;TZID=Europe/Rome:20270102T130000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -295,7 +79,7 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T130000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T130000
 DTEND;TZID=Europe/Rome:20270102T140000
 SUMMARY:Sabato Casa Dello Sport Day Prepartita [Sky Sport24]
@@ -303,23 +87,15 @@ DESCRIPTION:Categoria: Sport/Calcio\nFormazioni ufficiali e collegamenti in dire
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T140000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T140000
 DTEND;TZID=Europe/Rome:20270102T143000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T143000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T143000
-DTEND;TZID=Europe/Rome:20270102T150000
-SUMMARY:Casa dello Sport Internazionale [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nLe ultime notizie dai campi in Premier League e Bundesliga\, l'avvicinamento ai match con tutte le curiosita' e le voci dei protagonisti insieme a Federica Lodi e ai suoi ospiti.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T150000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T150000
 DTEND;TZID=Europe/Rome:20270102T153000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -327,7 +103,7 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T153000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T153000
 DTEND;TZID=Europe/Rome:20270102T155000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
@@ -335,119 +111,47 @@ DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risulta
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T155000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T155000
 DTEND;TZID=Europe/Rome:20270102T170000
 SUMMARY:Sabato Casa Dello Sport Day Superpost [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Calcio\nAnalisi post-partita\, conferenza stampa e news live dagli inviati sui campi di Serie A\, oltre agli highlights dei migliori eventi Sky Sport del sabato.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270102T170000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T170000
-DTEND;TZID=Europe/Rome:20270102T173000
-SUMMARY:Casa dello Sport Internazionale [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nLe ultime notizie dai campi in Premier League e Bundesliga\, l'avvicinamento ai match con tutte le curiosita' e le voci dei protagonisti insieme a Federica Lodi e ai suoi ospiti.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T173000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T173000
 DTEND;TZID=Europe/Rome:20270102T180000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T110000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T110000
-DTEND;TZID=Europe/Rome:20270103T113000
-SUMMARY:La Domenica Della Casa Dello Sport [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nIl meglio della domenica di Sky Sport con aggiornamenti prima\, durante e dopo il match di Serie A delle 12.30 con inviati dedicati sul campo.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270103T113000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270103T113000
 DTEND;TZID=Europe/Rome:20270103T120000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T120000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T120000
-DTEND;TZID=Europe/Rome:20270103T123000
-SUMMARY:La Domenica Della Casa Dello Sport [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nIl meglio della domenica di Sky Sport con aggiornamenti prima\, durante e dopo il match di Serie A delle 12.30 con inviati dedicati sul campo.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T123000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T123000
-DTEND;TZID=Europe/Rome:20270103T130000
-SUMMARY:La Domenica Della Casa Dello Sport [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nIl meglio della domenica di Sky Sport con aggiornamenti prima\, durante e dopo il match di Serie A delle 12.30 con inviati dedicati sul campo.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270103T130000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270103T130000
 DTEND;TZID=Europe/Rome:20270103T133000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T133000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T133000
-DTEND;TZID=Europe/Rome:20270103T140000
-SUMMARY:La Domenica Della Casa Dello Sport [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nIl meglio della domenica di Sky Sport con aggiornamenti prima\, durante e dopo il match di Serie A delle 12.30 con inviati dedicati sul campo.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T140000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T140000
-DTEND;TZID=Europe/Rome:20270103T143000
-SUMMARY:La Domenica Della Casa Dello Sport [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nIl meglio della domenica di Sky Sport con aggiornamenti prima\, durante e dopo il match di Serie A delle 12.30 con inviati dedicati sul campo.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270103T170000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270103T170000
 DTEND;TZID=Europe/Rome:20270103T173000
 SUMMARY:Il Tg della Casa dello Sport [Sky Sport24]
 DESCRIPTION:Categoria: Sport/Sport\nTutte le ultime notizie sportive\, i risultati\, gli aggiornamenti in diretta e le immagini del mondo sportivo targato Sky: calcio\, motori\, tennis\, basket\, golf e tanto altro.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T183000
-DTEND;TZID=Europe/Rome:20270103T190000
-SUMMARY:Casa dello Sport Internazionale [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nLe ultime notizie dai campi in Premier League e Bundesliga\, l'avvicinamento ai match con tutte le curiosita' e le voci dei protagonisti insieme a Federica Lodi e ai suoi ospiti.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T070000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T070000
-DTEND;TZID=Europe/Rome:20270104T073000
-SUMMARY:Casa dello Sport Internazionale [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nLe ultime notizie dai campi in Premier League e Bundesliga\, l'avvicinamento ai match con tutte le curiosita' e le voci dei protagonisti insieme a Federica Lodi e ai suoi ospiti.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T090000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T090000
-DTEND;TZID=Europe/Rome:20270104T093000
-SUMMARY:Casa dello Sport Internazionale [Sky Sport24]
-DESCRIPTION:Categoria: Sport/Calcio\nLe ultime notizie dai campi in Premier League e Bundesliga\, l'avvicinamento ai match con tutte le curiosita' e le voci dei protagonisti insieme a Federica Lodi e ai suoi ospiti.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270104T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270104T183000
 DTEND;TZID=Europe/Rome:20270104T190000
 SUMMARY:Campo Aperto [Sky Sport24]
@@ -455,7 +159,7 @@ DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre
 END:VEVENT
 BEGIN:VEVENT
 UID:20270104T190000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270104T190000
 DTEND;TZID=Europe/Rome:20270104T193000
 SUMMARY:Campo Aperto [Sky Sport24]
@@ -463,7 +167,7 @@ DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270105T183000
 DTEND;TZID=Europe/Rome:20270105T190000
 SUMMARY:Campo Aperto [Sky Sport24]
@@ -471,7 +175,7 @@ DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270106T183000
 DTEND;TZID=Europe/Rome:20270106T190000
 SUMMARY:Campo Aperto [Sky Sport24]
@@ -479,7 +183,7 @@ DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre
 END:VEVENT
 BEGIN:VEVENT
 UID:20270107T183000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270107T183000
 DTEND;TZID=Europe/Rome:20270107T190000
 SUMMARY:Campo Aperto [Sky Sport24]
@@ -487,7 +191,7 @@ DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre
 END:VEVENT
 BEGIN:VEVENT
 UID:20270107T190000-SkySport24.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270107T190000
 DTEND;TZID=Europe/Rome:20270107T193000
 SUMMARY:Campo Aperto [Sky Sport24]
@@ -495,7 +199,7 @@ DESCRIPTION:Categoria: Informazione/Sport\nTutti gli aggiornamenti dalle squadre
 END:VEVENT
 BEGIN:VEVENT
 UID:20270105T201000-SkySport252.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270105T201000
 DTEND;TZID=Europe/Rome:20270105T233000
 SUMMARY:Sunderland - Liverpool [Sky Sport]
@@ -503,7 +207,7 @@ DESCRIPTION:Categoria: Sport/Calcio\nCalcio Premier League 20a giornata. Calcio 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T110000-SkySport257.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270103T110000
 DTEND;TZID=Europe/Rome:20270103T150000
 SUMMARY:Cavese - Bari (diretta) [Sky Sport]
@@ -511,23 +215,15 @@ DESCRIPTION:Categoria: Sport/Calcio\nCod. 423660 - Serie C - 20a giornata. Calci
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T110000-SkySport259.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270103T110000
 DTEND;TZID=Europe/Rome:20270103T150000
 SUMMARY:Lumezzane - Ospitaletto F. (diretta) [Sky Sport]
 DESCRIPTION:Categoria: Sport/Calcio\nCod. 422497 - Serie C - 20a giornata. Calcio d'inizio ore 12.30.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T090000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T090000
-DTEND;TZID=Europe/Rome:20270101T105500
-SUMMARY:Italia - Fiji [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Rugby\nNel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270101T221000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270101T221000
 DTEND;TZID=Europe/Rome:20270101T223500
 SUMMARY:Liverpool\, Football and Music [Sky Sport Arena]
@@ -535,71 +231,15 @@ DESCRIPTION:Categoria: Sport/Calcio\n... Canio Premier Special. - Viaggio a Live
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T052500-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T052500
 DTEND;TZID=Europe/Rome:20270102T055000
 SUMMARY:Liverpool\, Football and Music [Sky Sport Arena]
 DESCRIPTION:Categoria: Sport/Calcio\n... Canio Premier Special. - Viaggio a Liverpool\, una citta' dove il legame tra calcio e musica supera ogni limite. Qui\, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica\, tra cui il porto.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T010000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T010000
-DTEND;TZID=Europe/Rome:20270103T030500
-SUMMARY:Italia - Fiji [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Rugby\nNel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T071000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T071000
-DTEND;TZID=Europe/Rome:20270104T074000
-SUMMARY:Americana [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T074000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T074000
-DTEND;TZID=Europe/Rome:20270104T081000
-SUMMARY:Pregara e Sprint [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T081000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T081000
-DTEND;TZID=Europe/Rome:20270104T091000
-SUMMARY:La gara [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T091000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T091000
-DTEND;TZID=Europe/Rome:20270104T105500
-SUMMARY:Italia - Fiji [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Rugby\nNel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T070000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T070000
-DTEND;TZID=Europe/Rome:20270107T080000
-SUMMARY:La gara [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T193000-SkySportArena.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T193000
-DTEND;TZID=Europe/Rome:20270107T213000
-SUMMARY:Trentino - Warszawa [Sky Sport Arena]
-DESCRIPTION:Categoria: Sport/Volley\n... Champions League Maschile. - E' il big match della Pool D\, Trento ospita i polacchi del Projekt Varsavia dell'azzurro Romano'. Tc Locatelli-Zorzi
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T130000-SkySportCalcio.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T130000
 DTEND;TZID=Europe/Rome:20270102T135500
 SUMMARY:Sabato Casa Dello Sport Day Prepartita [Sky Sport Calcio]
@@ -607,7 +247,7 @@ DESCRIPTION:Categoria: Sport/Calcio\n... Day Prepartita. - Formazioni ufficiali 
 END:VEVENT
 BEGIN:VEVENT
 UID:20270102T160000-SkySportCalcio.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T160000
 DTEND;TZID=Europe/Rome:20270102T162000
 SUMMARY:Sabato Casa Dello Sport Day Superpost [Sky Sport Calcio]
@@ -615,639 +255,15 @@ DESCRIPTION:Categoria: Sport/Calcio\n... Day Superpost. - Analisi post-partita\,
 END:VEVENT
 BEGIN:VEVENT
 UID:20270103T112000-SkySportCalcio.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270103T112000
 DTEND;TZID=Europe/Rome:20270103T132000
 SUMMARY:Cavese - Bari (diretta) [Sky Sport Calcio]
 DESCRIPTION:Categoria: Sport/Calcio\n... Serie C. - Tutte le partite del campionato di Serie C italiano.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T013000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T013000
-DTEND;TZID=Europe/Rome:20270101T021500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T031500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T031500
-DTEND;TZID=Europe/Rome:20270101T041500
-SUMMARY:GP Canada: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nQuinta gara della stagione sul circuito intitolato a Gilles Villeneuve\, con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T072500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T072500
-DTEND;TZID=Europe/Rome:20270101T081000
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T091500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T091500
-DTEND;TZID=Europe/Rome:20270101T101500
-SUMMARY:GP Canada: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nQuinta gara della stagione sul circuito intitolato a Gilles Villeneuve\, con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T132500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T132500
-DTEND;TZID=Europe/Rome:20270101T141500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T151500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T151500
-DTEND;TZID=Europe/Rome:20270101T161500
-SUMMARY:GP Canada: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nQuinta gara della stagione sul circuito intitolato a Gilles Villeneuve\, con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T170000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T170000
-DTEND;TZID=Europe/Rome:20270101T175500
-SUMMARY:GP Monaco: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nE' la gara piu' iconica del mondiale: Leclerc gioca in casa\, Antonelli viene da 4 successi di fila\, Norris e' l'ultimo Re di Monte-Carlo. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T175500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T175500
-DTEND;TZID=Europe/Rome:20270101T185500
-SUMMARY:GP Barcellona: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Barcellona settima gara del mondiale: tutti a caccia di Kimi Antonelli\, dominatore del mondiale e reduce da 5 vittorie consecutive. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T205500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T205500
-DTEND;TZID=Europe/Rome:20270101T214000
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T221500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T221500
-DTEND;TZID=Europe/Rome:20270101T230500
-SUMMARY:GP Gran Bretagna: Sprint [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T230500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T230500
-DTEND;TZID=Europe/Rome:20270102T000000
-SUMMARY:GP Monaco: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nE' la gara piu' iconica del mondiale: Leclerc gioca in casa\, Antonelli viene da 4 successi di fila\, Norris e' l'ultimo Re di Monte-Carlo. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T000000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T000000
-DTEND;TZID=Europe/Rome:20270102T010000
-SUMMARY:GP Barcellona: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Barcellona settima gara del mondiale: tutti a caccia di Kimi Antonelli\, dominatore del mondiale e reduce da 5 vittorie consecutive. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T025000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T025000
-DTEND;TZID=Europe/Rome:20270102T033000
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T041000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T041000
-DTEND;TZID=Europe/Rome:20270102T050000
-SUMMARY:GP Gran Bretagna: Sprint [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T050000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T050000
-DTEND;TZID=Europe/Rome:20270102T055500
-SUMMARY:GP Monaco: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nE' la gara piu' iconica del mondiale: Leclerc gioca in casa\, Antonelli viene da 4 successi di fila\, Norris e' l'ultimo Re di Monte-Carlo. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T055500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T055500
-DTEND;TZID=Europe/Rome:20270102T065500
-SUMMARY:GP Barcellona: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Barcellona settima gara del mondiale: tutti a caccia di Kimi Antonelli\, dominatore del mondiale e reduce da 5 vittorie consecutive. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T090000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T090000
-DTEND;TZID=Europe/Rome:20270102T094000
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T101500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T101500
-DTEND;TZID=Europe/Rome:20270102T110500
-SUMMARY:GP Gran Bretagna: Sprint [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T110500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T110500
-DTEND;TZID=Europe/Rome:20270102T120000
-SUMMARY:GP Monaco: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nE' la gara piu' iconica del mondiale: Leclerc gioca in casa\, Antonelli viene da 4 successi di fila\, Norris e' l'ultimo Re di Monte-Carlo. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T120000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T120000
-DTEND;TZID=Europe/Rome:20270102T130000
-SUMMARY:GP Barcellona: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Barcellona settima gara del mondiale: tutti a caccia di Kimi Antonelli\, dominatore del mondiale e reduce da 5 vittorie consecutive. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T145500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T145500
-DTEND;TZID=Europe/Rome:20270102T154000
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T161500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T161500
-DTEND;TZID=Europe/Rome:20270102T170000
-SUMMARY:GP Gran Bretagna: Sprint [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T170000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T170000
-DTEND;TZID=Europe/Rome:20270102T180000
-SUMMARY:GP Gran Bretagna: Sprint [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T180000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T180000
-DTEND;TZID=Europe/Rome:20270102T190000
-SUMMARY:GP Gran Bretagna: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone Russell\, Norris e Hamilton giocano in casa ma il leader del mondiale Antonelli vuole tornare a vincere. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T215500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T215500
-DTEND;TZID=Europe/Rome:20270102T225500
-SUMMARY:GP Ungheria: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUltima gara prima della pausa estiva. Kimi Antonelli ha vinto 6 dei primi 10 GP ma la pista dell'Hungaroring puo' esaltare la Ferrari. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T225500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T225500
-DTEND;TZID=Europe/Rome:20270103T000000
-SUMMARY:GP Gran Bretagna: Sprint [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T000000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T000000
-DTEND;TZID=Europe/Rome:20270103T005500
-SUMMARY:GP Gran Bretagna: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone Russell\, Norris e Hamilton giocano in casa ma il leader del mondiale Antonelli vuole tornare a vincere. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T035500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T035500
-DTEND;TZID=Europe/Rome:20270103T050000
-SUMMARY:GP Ungheria: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUltima gara prima della pausa estiva. Kimi Antonelli ha vinto 6 dei primi 10 GP ma la pista dell'Hungaroring puo' esaltare la Ferrari. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T050000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T050000
-DTEND;TZID=Europe/Rome:20270103T060000
-SUMMARY:GP Gran Bretagna: Sprint [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T060000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T060000
-DTEND;TZID=Europe/Rome:20270103T065500
-SUMMARY:GP Gran Bretagna: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone Russell\, Norris e Hamilton giocano in casa ma il leader del mondiale Antonelli vuole tornare a vincere. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T095500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T095500
-DTEND;TZID=Europe/Rome:20270103T105500
-SUMMARY:GP Ungheria: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUltima gara prima della pausa estiva. Kimi Antonelli ha vinto 6 dei primi 10 GP ma la pista dell'Hungaroring puo' esaltare la Ferrari. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T105500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T105500
-DTEND;TZID=Europe/Rome:20270103T120000
-SUMMARY:GP Gran Bretagna: Sprint [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T120000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T120000
-DTEND;TZID=Europe/Rome:20270103T130000
-SUMMARY:GP Gran Bretagna: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Silverstone Russell\, Norris e Hamilton giocano in casa ma il leader del mondiale Antonelli vuole tornare a vincere. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T155500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T155500
-DTEND;TZID=Europe/Rome:20270103T165500
-SUMMARY:GP Ungheria: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUltima gara prima della pausa estiva. Kimi Antonelli ha vinto 6 dei primi 10 GP ma la pista dell'Hungaroring puo' esaltare la Ferrari. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T193000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T193000
-DTEND;TZID=Europe/Rome:20270103T194500
-SUMMARY:Barcellona [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nRipercorriamo alcune delle vittorie avvenute sul Circuit de Barcelona Catalunya\, come quella in volata di Kush Maini e il primo successo in gara di Rafael Camara.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T200500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T200500
-DTEND;TZID=Europe/Rome:20270103T205000
-SUMMARY:GP Olanda Sprint Race [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Zandvoort prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T205000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T205000
-DTEND;TZID=Europe/Rome:20270103T215000
-SUMMARY:GP Olanda Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nDopo la sosta estiva il mondiale riparte nella tana di Max Verstappen e con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T215000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T215000
-DTEND;TZID=Europe/Rome:20270103T223500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T012500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T012500
-DTEND;TZID=Europe/Rome:20270104T014000
-SUMMARY:Barcellona [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nRipercorriamo alcune delle vittorie avvenute sul Circuit de Barcelona Catalunya\, come quella in volata di Kush Maini e il primo successo in gara di Rafael Camara.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T015500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T015500
-DTEND;TZID=Europe/Rome:20270104T030000
-SUMMARY:GP Olanda Sprint Race [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Zandvoort prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T030000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T030000
-DTEND;TZID=Europe/Rome:20270104T035500
-SUMMARY:GP Olanda Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nDopo la sosta estiva il mondiale riparte nella tana di Max Verstappen e con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T035500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T035500
-DTEND;TZID=Europe/Rome:20270104T044000
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T073500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T073500
-DTEND;TZID=Europe/Rome:20270104T075000
-SUMMARY:Barcellona [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nRipercorriamo alcune delle vittorie avvenute sul Circuit de Barcelona Catalunya\, come quella in volata di Kush Maini e il primo successo in gara di Rafael Camara.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T080500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T080500
-DTEND;TZID=Europe/Rome:20270104T090000
-SUMMARY:GP Olanda Sprint Race [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Zandvoort prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T090000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T090000
-DTEND;TZID=Europe/Rome:20270104T100000
-SUMMARY:GP Olanda Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nDopo la sosta estiva il mondiale riparte nella tana di Max Verstappen e con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T100000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T100000
-DTEND;TZID=Europe/Rome:20270104T104500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T133500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T133500
-DTEND;TZID=Europe/Rome:20270104T135000
-SUMMARY:Barcellona [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nRipercorriamo alcune delle vittorie avvenute sul Circuit de Barcelona Catalunya\, come quella in volata di Kush Maini e il primo successo in gara di Rafael Camara.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T140500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T140500
-DTEND;TZID=Europe/Rome:20270104T150000
-SUMMARY:GP Olanda Sprint Race [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Zandvoort prima gara del weekend sulla distanza di 100km: chi conquistera' gli 8 punti in palio per il vincitore? Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T150000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T150000
-DTEND;TZID=Europe/Rome:20270104T160000
-SUMMARY:GP Olanda Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nDopo la sosta estiva il mondiale riparte nella tana di Max Verstappen e con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T160000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T160000
-DTEND;TZID=Europe/Rome:20270104T164500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T212500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T212500
-DTEND;TZID=Europe/Rome:20270104T221000
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T033000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T033000
-DTEND;TZID=Europe/Rome:20270105T041500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T093000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T093000
-DTEND;TZID=Europe/Rome:20270105T101500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T153000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T153000
-DTEND;TZID=Europe/Rome:20270105T161500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T170000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T170000
-DTEND;TZID=Europe/Rome:20270105T180000
-SUMMARY:GP Olanda Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nDopo la sosta estiva il mondiale riparte nella tana di Max Verstappen e con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T230000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T230000
-DTEND;TZID=Europe/Rome:20270106T000000
-SUMMARY:GP Olanda Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nDopo la sosta estiva il mondiale riparte nella tana di Max Verstappen e con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T003000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T003000
-DTEND;TZID=Europe/Rome:20270106T013000
-SUMMARY:GP Italia: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Monza la gara piu' veloce dell'anno: grande attesa per i padroni di casa\, le due Ferrari e il leader del mondiale Antonelli. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T050000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T050000
-DTEND;TZID=Europe/Rome:20270106T060000
-SUMMARY:GP Olanda Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nDopo la sosta estiva il mondiale riparte nella tana di Max Verstappen e con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T110000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T110000
-DTEND;TZID=Europe/Rome:20270106T120000
-SUMMARY:GP Olanda Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nDopo la sosta estiva il mondiale riparte nella tana di Max Verstappen e con Kimi Antonelli leader della classifica. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T170000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T170000
-DTEND;TZID=Europe/Rome:20270106T180000
-SUMMARY:GP Madrid: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nPrima storica gara sul nuovo circuito di Madrid. Antonelli comanda la classifica con 66 punti su Russell\, Ferrari in cerca di riscatto. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T183000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T183000
-DTEND;TZID=Europe/Rome:20270106T191500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T201500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T201500
-DTEND;TZID=Europe/Rome:20270106T211500
-SUMMARY:GP Azerbaijan: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Baku si corre eccezionalmente di sabato. Antonelli\, gia' otto vittorie in stagione\, guida la classifica con 81 punti su Russell. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T220000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T220000
-DTEND;TZID=Europe/Rome:20270106T230000
-SUMMARY:GP Bahrein: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nSi recupera a Sepang il GP del Bahrain. Nel 2017\, l'ultima volta in Malesia\, vinse Max Verstappen. Telecronaca di Carlo Vanzini\, Ivan Capelli e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T230000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T230000
-DTEND;TZID=Europe/Rome:20270107T000000
-SUMMARY:GP Madrid: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nPrima storica gara sul nuovo circuito di Madrid. Antonelli comanda la classifica con 66 punti su Russell\, Ferrari in cerca di riscatto. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T003000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T003000
-DTEND;TZID=Europe/Rome:20270107T011500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T021500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T021500
-DTEND;TZID=Europe/Rome:20270107T031500
-SUMMARY:GP Azerbaijan: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Baku si corre eccezionalmente di sabato. Antonelli\, gia' otto vittorie in stagione\, guida la classifica con 81 punti su Russell. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T040000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T040000
-DTEND;TZID=Europe/Rome:20270107T050000
-SUMMARY:GP Bahrein: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nSi recupera a Sepang il GP del Bahrain. Nel 2017\, l'ultima volta in Malesia\, vinse Max Verstappen. Telecronaca di Carlo Vanzini\, Ivan Capelli e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T050000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T050000
-DTEND;TZID=Europe/Rome:20270107T060000
-SUMMARY:GP Madrid: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nPrima storica gara sul nuovo circuito di Madrid. Antonelli comanda la classifica con 66 punti su Russell\, Ferrari in cerca di riscatto. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T063000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T063000
-DTEND;TZID=Europe/Rome:20270107T071500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T081500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T081500
-DTEND;TZID=Europe/Rome:20270107T091500
-SUMMARY:GP Azerbaijan: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Baku si corre eccezionalmente di sabato. Antonelli\, gia' otto vittorie in stagione\, guida la classifica con 81 punti su Russell. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T100000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T100000
-DTEND;TZID=Europe/Rome:20270107T110000
-SUMMARY:GP Bahrein: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nSi recupera a Sepang il GP del Bahrain. Nel 2017\, l'ultima volta in Malesia\, vinse Max Verstappen. Telecronaca di Carlo Vanzini\, Ivan Capelli e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T110000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T110000
-DTEND;TZID=Europe/Rome:20270107T120000
-SUMMARY:GP Madrid: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nPrima storica gara sul nuovo circuito di Madrid. Antonelli comanda la classifica con 66 punti su Russell\, Ferrari in cerca di riscatto. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T123000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T123000
-DTEND;TZID=Europe/Rome:20270107T131500
-SUMMARY:Inside The Team [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T141500-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T141500
-DTEND;TZID=Europe/Rome:20270107T151500
-SUMMARY:GP Azerbaijan: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Baku si corre eccezionalmente di sabato. Antonelli\, gia' otto vittorie in stagione\, guida la classifica con 81 punti su Russell. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T160000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T160000
-DTEND;TZID=Europe/Rome:20270107T170000
-SUMMARY:GP Bahrein: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nSi recupera a Sepang il GP del Bahrain. Nel 2017\, l'ultima volta in Malesia\, vinse Max Verstappen. Telecronaca di Carlo Vanzini\, Ivan Capelli e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T170000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T170000
-DTEND;TZID=Europe/Rome:20270107T180000
-SUMMARY:GP Singapore: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nGara n^ 17 della stagione: tra le luci di Marina Bay Verstappen non ha mai vinto e negli ultimi 4 anni hanno trionfato 4 team diversi. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T210000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T210000
-DTEND;TZID=Europe/Rome:20270107T220000
-SUMMARY:GP Stati Uniti: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nA Austin il primo match point per Kimi Antonelli: anche se le probabilita' non sono tante\, in Texas puo' gia' laurearsi campione del mondo. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T230000-SkySportF1.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T230000
-DTEND;TZID=Europe/Rome:20270108T000000
-SUMMARY:GP Singapore: Gara [Sky Sport F1]
-DESCRIPTION:Categoria: Sport/Motori\nGara n^ 17 della stagione: tra le luci di Marina Bay Verstappen non ha mai vinto e negli ultimi 4 anni hanno trionfato 4 team diversi. Telecronaca di Carlo Vanzini\, Marc Gene' e Roberto Chinchero.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270107T133000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270107T133000
 DTEND;TZID=Europe/Rome:20270107T153000
 SUMMARY:Milan - Liverpool 2007 [Sky Sport Legend]
@@ -1255,7 +271,7 @@ DESCRIPTION:Categoria: Sport/Calcio\n... Champions League Story. - Riviviamo i m
 END:VEVENT
 BEGIN:VEVENT
 UID:20270107T220000-SkySportLegend.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270107T220000
 DTEND;TZID=Europe/Rome:20270108T000000
 SUMMARY:Milan - Liverpool 2007 [Sky Sport Legend]
@@ -1263,559 +279,39 @@ DESCRIPTION:Categoria: Sport/Calcio\n... Champions League Story. - Riviviamo i m
 END:VEVENT
 BEGIN:VEVENT
 UID:20270101T083000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270101T083000
 DTEND;TZID=Europe/Rome:20270101T101500
 SUMMARY:Aston Villa - Liverpool [Sky Sport Max]
 DESCRIPTION:Categoria: Sport/Calcio\nDal Villa Park di Birmingham\, Inghilterra.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270101T114000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T114000
-DTEND;TZID=Europe/Rome:20270101T122500
-SUMMARY:Inside The Team [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T213500-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T213500
-DTEND;TZID=Europe/Rome:20270101T223500
-SUMMARY:La gara [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T145500-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T145500
 DTEND;TZID=Europe/Rome:20270102T170000
 SUMMARY:Liverpool - Coventry City [Sky Sport Max]
 DESCRIPTION:Categoria: Sport/Calcio\n... Premier League. - Reds con 8 punti in 4 giornate. -8 dall'Arsenal. Coventry quartultimo con appena un punto in 5 giornate. Ha perso le ultime 4 sfide di Premier a Liverpool. TC: Nicolo' Ramella
 END:VEVENT
 BEGIN:VEVENT
-UID:20270103T030000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T030000
-DTEND;TZID=Europe/Rome:20270103T040000
-SUMMARY:La gara [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T050000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T050000
-DTEND;TZID=Europe/Rome:20270103T055500
-SUMMARY:La gara [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270103T112000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270103T112000
 DTEND;TZID=Europe/Rome:20270103T132000
 SUMMARY:Lumezzane - Ospitaletto F. (diretta) [Sky Sport Max]
 DESCRIPTION:Categoria: Sport/Calcio\n... (diretta) Serie C. - Dal Nuovo Stadio Comunale di Lumezzane\, Lombardia\, Italia.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270104T115000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T115000
-DTEND;TZID=Europe/Rome:20270104T123500
-SUMMARY:Inside The Team [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T172500-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T172500
-DTEND;TZID=Europe/Rome:20270104T182500
-SUMMARY:La gara [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270106T223000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270106T223000
 DTEND;TZID=Europe/Rome:20270106T230000
 SUMMARY:Liverpool\, Football and Music [Sky Sport Max]
 DESCRIPTION:Categoria: Sport/Calcio\n... Canio Premier Special. - Viaggio a Liverpool\, una citta' dove il legame tra calcio e musica supera ogni limite. Qui\, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica\, tra cui il porto.
 END:VEVENT
 BEGIN:VEVENT
-UID:20270107T030000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T030000
-DTEND;TZID=Europe/Rome:20270107T033000
-SUMMARY:Americana [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T033000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T033000
-DTEND;TZID=Europe/Rome:20270107T040000
-SUMMARY:Pregara e Sprint [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T040000-SkySportMax.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T040000
-DTEND;TZID=Europe/Rome:20270107T050000
-SUMMARY:La gara [Sky Sport Max]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T083000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T083000
-DTEND;TZID=Europe/Rome:20270104T103000
-SUMMARY:Italia - Fiji [Sky Sport Mix]
-DESCRIPTION:Categoria: Sport/Rugby\nNel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T030000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T030000
-DTEND;TZID=Europe/Rome:20270105T050000
-SUMMARY:Italia - Fiji [Sky Sport Mix]
-DESCRIPTION:Categoria: Sport/Rugby\nNel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T150000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T150000
-DTEND;TZID=Europe/Rome:20270105T170000
-SUMMARY:Inghilterra - All Blacks [Sky Sport Mix]
-DESCRIPTION:Categoria: Sport/Rugby\n... Championship. - Nations Championship 2026\, la finale terzo posto si gioca tra Inghilterra e Nuova Zelanda. Rematch della peggior sconfitta della storia All Blacks contro gli inglesi. Telecronaca Pierantozzi/De Rossi
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T150000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T150000
-DTEND;TZID=Europe/Rome:20270106T170000
-SUMMARY:Italia - Fiji [Sky Sport Mix]
-DESCRIPTION:Categoria: Sport/Rugby\nNel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T230000-SkySportMix.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T230000
-DTEND;TZID=Europe/Rome:20270108T010000
-SUMMARY:Italia - Fiji [Sky Sport Mix]
-DESCRIPTION:Categoria: Sport/Rugby\nNel rematch di Londra Fiji e Italia lottano per evitare l'ultimo posto nel Nations Championship 2026. Gli azzurri vogliono tornare al successo dopo 7 ko di fila. Telecronaca Pierantozzi/Fusetti.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T193000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T193000
-DTEND;TZID=Europe/Rome:20270101T200000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T200000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T200000
-DTEND;TZID=Europe/Rome:20270101T203000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T203000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T203000
-DTEND;TZID=Europe/Rome:20270101T212500
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T013000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T013000
-DTEND;TZID=Europe/Rome:20270102T015500
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T015500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T015500
-DTEND;TZID=Europe/Rome:20270102T023000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T023000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T023000
-DTEND;TZID=Europe/Rome:20270102T032500
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T073000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T073000
-DTEND;TZID=Europe/Rome:20270102T075500
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T075500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T075500
-DTEND;TZID=Europe/Rome:20270102T082500
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T082500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T082500
-DTEND;TZID=Europe/Rome:20270102T093000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T132500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T132500
-DTEND;TZID=Europe/Rome:20270102T135500
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T135500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T135500
-DTEND;TZID=Europe/Rome:20270102T142500
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T142500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T142500
-DTEND;TZID=Europe/Rome:20270102T153000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T202500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T202500
-DTEND;TZID=Europe/Rome:20270102T205500
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T205500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T205500
-DTEND;TZID=Europe/Rome:20270102T215500
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T023000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T023000
-DTEND;TZID=Europe/Rome:20270103T025500
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T025500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T025500
-DTEND;TZID=Europe/Rome:20270103T035500
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T082500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T082500
-DTEND;TZID=Europe/Rome:20270103T085500
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T085500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T085500
-DTEND;TZID=Europe/Rome:20270103T095500
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T142500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T142500
-DTEND;TZID=Europe/Rome:20270103T145500
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270103T145500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270103T145500
-DTEND;TZID=Europe/Rome:20270103T155500
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T185500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T185500
-DTEND;TZID=Europe/Rome:20270104T193000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T193000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T193000
-DTEND;TZID=Europe/Rome:20270104T200000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270104T200000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270104T200000
-DTEND;TZID=Europe/Rome:20270104T210000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T010500-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T010500
-DTEND;TZID=Europe/Rome:20270105T013000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T013000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T013000
-DTEND;TZID=Europe/Rome:20270105T020000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T020000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T020000
-DTEND;TZID=Europe/Rome:20270105T025500
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T070000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T070000
-DTEND;TZID=Europe/Rome:20270105T073000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T073000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T073000
-DTEND;TZID=Europe/Rome:20270105T080000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T080000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T080000
-DTEND;TZID=Europe/Rome:20270105T090000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T130000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T130000
-DTEND;TZID=Europe/Rome:20270105T133000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T133000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T133000
-DTEND;TZID=Europe/Rome:20270105T140000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270105T140000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270105T140000
-DTEND;TZID=Europe/Rome:20270105T150000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T170000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T170000
-DTEND;TZID=Europe/Rome:20270106T173000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T173000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T173000
-DTEND;TZID=Europe/Rome:20270106T180000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T180000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T180000
-DTEND;TZID=Europe/Rome:20270106T190000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T230000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T230000
-DTEND;TZID=Europe/Rome:20270106T233000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270106T233000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270106T233000
-DTEND;TZID=Europe/Rome:20270107T000000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T000000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T000000
-DTEND;TZID=Europe/Rome:20270107T010000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T050000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T050000
-DTEND;TZID=Europe/Rome:20270107T053000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T053000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T053000
-DTEND;TZID=Europe/Rome:20270107T060000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T060000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T060000
-DTEND;TZID=Europe/Rome:20270107T070000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T110000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T110000
-DTEND;TZID=Europe/Rome:20270107T113000
-SUMMARY:Americana [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T113000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T113000
-DTEND;TZID=Europe/Rome:20270107T120000
-SUMMARY:Pregara e Sprint [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270107T120000-SkySportMotoGP.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270107T120000
-DTEND;TZID=Europe/Rome:20270107T130000
-SUMMARY:La gara [Sky Sport MotoGP]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T004500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T004500
-DTEND;TZID=Europe/Rome:20270101T013000
-SUMMARY:Inside The Team [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T083000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T083000
-DTEND;TZID=Europe/Rome:20270101T091500
-SUMMARY:Inside The Team [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270101T233000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270101T233000
-DTEND;TZID=Europe/Rome:20270102T000000
-SUMMARY:Americana [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Motori\nAl Ranch di Tavullia la sfida tra i piloti e' sull'ovale che fa parte del tracciato\, dove i piloti si sfidano in una gara ad eliminazione molto spettacolare. Commento Rosario Triolo
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T000000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T000000
-DTEND;TZID=Europe/Rome:20270102T002500
-SUMMARY:Pregara e Sprint [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Motori\nIl pregara\, in stile MotoGP\, con le curiosita'\, le interviste e la griglia di partenza della 100 km dei Campioni che si disputa al Ranch di Tavullia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T002500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T002500
-DTEND;TZID=Europe/Rome:20270102T013000
-SUMMARY:La gara [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Motori\nAl ranch di Tavullia la classica sfida sulla pista di flat track\, con moltissimi piloti del motomondiale e delle due ruote che proveranno a conquistare il podio della sfida prenatalizia.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T030000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T030000
-DTEND;TZID=Europe/Rome:20270102T034500
-SUMMARY:Inside The Team [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
-UID:20270102T062500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
-DTSTART;TZID=Europe/Rome:20270102T062500
-DTEND;TZID=Europe/Rome:20270102T071000
-SUMMARY:Inside The Team [Sky Sport Uno]
-DESCRIPTION:Categoria: Sport/Motori\nUn intero weekend di F1 con Matteo Bobbi al fianco di Antonelli per scoprire tutto il lavoro che c'e' dietro a un Gran Premio.
-END:VEVENT
-BEGIN:VEVENT
 UID:20270102T172500-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270102T172500
 DTEND;TZID=Europe/Rome:20270102T193000
 SUMMARY:Bournemouth - Aston Villa [Sky Sport Uno]
@@ -1823,7 +319,7 @@ DESCRIPTION:Categoria: Sport/Calcio\n... Premier League. - Il Bournemouth ha rit
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T190000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270106T190000
 DTEND;TZID=Europe/Rome:20270106T193000
 SUMMARY:Liverpool\, Football and Music [Sky Sport Uno]
@@ -1831,7 +327,7 @@ DESCRIPTION:Categoria: Sport/Calcio\n... Canio Premier Special. - Viaggio a Live
 END:VEVENT
 BEGIN:VEVENT
 UID:20270106T193000-SkySportUno.it@SD@skysport-epg
-DTSTAMP:20270101T183316Z
+DTSTAMP:20270101T193657Z
 DTSTART;TZID=Europe/Rome:20270106T193000
 DTEND;TZID=Europe/Rome:20270106T213000
 SUMMARY:20ga Diretta Gol [Sky Sport Uno]
